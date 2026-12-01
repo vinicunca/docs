@@ -48,13 +48,7 @@ import { VisuallyHidden } from 'akar';
 
 Anything you put inside this component will be hidden from the screen but will be announced by screen readers.
 
-| Prop | Default | Type | Description |
-| --- | --- | --- | --- |
-          <br />
-          Read our <a href=&quot;/akar/guides/composition&quot;>Composition</a> guide for more details.</p>`
-    },
-  ]"
-/>
+:akar-api{name="VisuallyHidden"}
 
 ## Accessibility
 

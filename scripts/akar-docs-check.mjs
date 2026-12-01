@@ -25,7 +25,10 @@ const DEMOS = join(HUB, 'app/components/content/akar/demo');
 
 // Components that are in the metadata but are documented on purpose without
 // their own `:akar-api` table. Keep a reason next to each entry.
-const IGNORED = new Map([]);
+const IGNORED = new Map([
+  ['ScrollAreaScrollbarGlimpse', 'Rendered by ScrollAreaScrollbar when ScrollAreaRoot has type="glimpse"; not used directly'],
+  ['Viewport', 'Standalone scroll container that hides scrollbars; no Akar part uses it and Reka UI does not document it'],
+]);
 
 const args = process.argv.slice(2);
 const baseFlag = args.indexOf('--base');
