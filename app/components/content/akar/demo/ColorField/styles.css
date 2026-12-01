@@ -40,10 +40,10 @@
     padding: 8px 12px;
     color: var(--mauve-12);
     font-size: 14px;
-    background-color: var(--black-a5);
+    background-color: var(--ui-color-bg);
     border: none;
     border-radius: 6px;
-    box-shadow: 0 0 0 1px var(--black-a9);
+    box-shadow: 0 0 0 1px var(--ui-color-border-accented);
   }
 
   .ColorFieldInput:focus {

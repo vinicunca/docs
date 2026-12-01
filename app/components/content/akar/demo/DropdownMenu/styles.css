@@ -11,7 +11,8 @@
   .DropdownMenuContent,
   .DropdownMenuSubContent {
     min-width: 220px;
-    background-color: white;
+    background-color: var(--ui-color-bg);
+    border: 1px solid var(--ui-color-border);
     border-radius: 6px;
     padding: 5px;
     box-shadow:
@@ -71,7 +72,7 @@
   .DropdownMenuRadioItem[data-highlighted],
   .DropdownMenuSubTrigger[data-highlighted] {
     background-color: var(--grass-9);
-    color: var(--grass-1);
+    color: var(--ui-color-text-inverted);
   }
 
   .DropdownMenuLabel {
@@ -97,7 +98,7 @@
   }
 
   .DropdownMenuArrow {
-    fill: white;
+    fill: var(--ui-color-border);
   }
 
   .IconButton {
@@ -109,14 +110,15 @@
     align-items: center;
     justify-content: center;
     color: var(--grass-11);
-    background-color: white;
+    background-color: var(--ui-color-bg);
+    border: 1px solid var(--ui-color-border);
     box-shadow: 0 2px 10px var(--black-a7);
   }
   .IconButton:hover {
     background-color: var(--grass-3);
   }
-  .IconButton:focus {
-    box-shadow: 0 0 0 2px black;
+  .IconButton:focus-visible {
+    box-shadow: 0 0 0 2px var(--grass-7);
   }
 
   .RightSlot {
@@ -125,7 +127,7 @@
     color: var(--mauve-11);
   }
   [data-highlighted] > .RightSlot {
-    color: white;
+    color: var(--ui-color-text-inverted);
   }
   [data-disabled] .RightSlot {
     color: var(--mauve-8);

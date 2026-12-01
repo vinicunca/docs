@@ -13,8 +13,6 @@ links:
 ---
 ## Range Calendar
 
-:badge[Alpha]
-
 :akar-preview{name="RangeCalendar"}
 
 ## Features

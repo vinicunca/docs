@@ -109,6 +109,8 @@ data: [{"attribute":"[data-selected]","values":["true",""]},{"attribute":"[data-
 
 Placeholder element when the list is long, and only a small amount of `siblingCount` was set and `showEdges` was set to `true`.
 
+A bare `…` or an icon with no name is hidden from assistive technology with `aria-hidden`. Content with its own text, a name (`alt`, `aria-label`, `title`) or a focusable element stays exposed. An explicit `aria-hidden` on the part wins.
+
 :akar-api{name="PaginationEllipsis"}
 
 ::akar-data-attributes

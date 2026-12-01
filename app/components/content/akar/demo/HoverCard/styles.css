@@ -10,7 +10,8 @@
     border-radius: 6px;
     padding: 20px;
     width: 300px;
-    background-color: white;
+    background-color: var(--ui-color-bg);
+    border: 1px solid var(--ui-color-border);
     box-shadow:
       hsl(206 22% 7% / 35%) 0px 10px 38px -10px,
       hsl(206 22% 7% / 20%) 0px 10px 20px -15px;
@@ -32,7 +33,7 @@
   }
 
   .HoverCardArrow {
-    fill: white;
+    fill: var(--ui-color-border);
   }
 
   .ImageTrigger {
@@ -40,8 +41,8 @@
     border-radius: 100%;
     display: inline-block;
   }
-  .ImageTrigger:focus {
-    box-shadow: 0 0 0 2px white;
+  .ImageTrigger:focus-visible {
+    box-shadow: 0 0 0 2px var(--mauve-8);
   }
 
   .Image {

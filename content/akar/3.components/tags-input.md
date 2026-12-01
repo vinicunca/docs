@@ -185,6 +185,6 @@ const delimiter = /[ ,;\t\n\r]+/
 
 ::akar-keyboard
 ---
-data: [{"keys":["Delete"],"description":" When tag is active, remove it and set the tag on right active."},{"keys":["Backspace"],"description":" When tag is active, remove it and set the tag on left active. If there are no tags to the left, either the next tags gets focus, or the input."},{"keys":["ArrowRight"],"description":" Set the next tag active."},{"keys":["ArrowLeft"],"description":" Set the previous tag active."},{"keys":["Home"],"description":" Set the first tag active"},{"keys":["End"],"description":" Set the last tag active"}]
+data: [{"keys":["Delete"],"description":" When tag is active, remove it and set the tag on right active."},{"keys":["Backspace"],"description":" When tag is active, remove it and set the tag on left active. If there are no tags to the left, either the next tags gets focus, or the input."},{"keys":["ArrowRight"],"description":" Set the next tag active."},{"keys":["ArrowLeft"],"description":" Set the previous tag active."},{"keys":["Home"],"description":"When a tag is active, sets the first tag active. Otherwise, moves the input caret."},{"keys":["End"],"description":"When a tag is active, sets the last tag active. Otherwise, moves the input caret."}]
 ---
 ::

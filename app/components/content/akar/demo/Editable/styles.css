@@ -1,3 +1,5 @@
+@import '../_colors/grass.css';
+
 @scope (.akar-demo-Editable) {
   .EditableRoot {
     display: flex;
@@ -6,7 +8,7 @@
   }
 
   .EditableArea {
-    color: var(--white);
+    color: var(--ui-color-text-highlighted);
     width: 250px;
   }
 
@@ -24,8 +26,8 @@
     font-size: 0.9375rem;
     padding: 0.9375rem 1.25rem;
     height: 2.1875rem;
-    background-color: var(--grass8);
-    color: var(--white);
+    background-color: var(--grass-9);
+    color: var(--ui-color-text-inverted);
     box-shadow:
       0px 2px 1.25rem rgba(0, 0, 0, 0.07),
       0px 2px 1.25rem rgba(0, 0, 0, 0.07);
@@ -44,8 +46,9 @@
     font-size: 0.9375rem;
     padding: 0.9375rem 1.25rem;
     height: 2.1875rem;
-    background-color: var(--white);
-    color: var(--grass11);
+    background-color: var(--ui-color-bg);
+    border: 1px solid var(--ui-color-border);
+    color: var(--grass-11);
     box-shadow:
       0px 2px 1.25rem rgba(0, 0, 0, 0.07),
       0px 2px 1.25rem rgba(0, 0, 0, 0.07);

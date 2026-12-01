@@ -10,7 +10,8 @@
 
   .MenubarRoot {
     display: flex;
-    background-color: white;
+    background-color: var(--ui-color-bg);
+    border: 1px solid var(--ui-color-border);
     padding: 3px;
     border-radius: 6px;
     box-shadow: 0 2px 10px var(--black-a7);
@@ -39,7 +40,8 @@
   .MenubarContent,
   .MenubarSubContent {
     min-width: 220px;
-    background-color: white;
+    background-color: var(--ui-color-bg);
+    border: 1px solid var(--ui-color-border);
     border-radius: 6px;
     padding: 5px;
     box-shadow:
@@ -85,7 +87,7 @@
   .MenubarCheckboxItem[data-highlighted],
   .MenubarRadioItem[data-highlighted] {
     background-image: linear-gradient(135deg, var(--grass-9) 0%, var(--grass-10) 100%);
-    color: var(--grass-1);
+    color: var(--ui-color-text-inverted);
   }
 
   .MenubarItem[data-disabled],
@@ -118,7 +120,7 @@
   }
 
   [data-highlighted] > .RightSlot {
-    color: white;
+    color: var(--ui-color-text-inverted);
   }
 
   [data-disabled] > .RightSlot {

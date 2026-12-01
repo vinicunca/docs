@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { ConfigProvider } from 'akar';
+
 const props = defineProps<{
   /** Demo folder name, e.g. `Accordion`. */
   name: string;
@@ -33,6 +35,10 @@ const { data: source } = await useAsyncData(`akar-demo-source-${props.name}`, as
   return { vue, css };
 });
 
+// Portalled parts (popover content, dialogs, toasts…) teleport into this
+// container. It carries the demo's class, so the demo's `@scope` CSS reaches them.
+const portalId = `akar-portal-${useId()}`;
+
 const markdown = computed(() => {
   const vue = source.value?.vue?.trim();
   if (!vue) {
@@ -49,16 +55,23 @@ const markdown = computed(() => {
 <template>
   <div class="akar-preview my-5">
     <div
+      :id="portalId"
+      :class="`akar-demo-${name}`"
+      class="relative z-50"
+    />
+    <div
       v-if="resolved"
-      class="border border-border-muted rounded-t-md relative z-1 overflow-auto"
+      class="border border-b-0 border-border-muted rounded-t-md relative z-1"
     >
-      <div class="p-6 bg-background-muted/40 flex min-h-40 items-center justify-center">
-        <component :is="resolved" />
+      <div class="p-4 flex min-h-40 items-center justify-center">
+        <ConfigProvider :teleport-to="`#${portalId}`">
+          <component :is="resolved" />
+        </ConfigProvider>
       </div>
     </div>
     <p
       v-else
-      class="text-sm color-text-muted p-4 border border-border-muted rounded-t-md"
+      class="text-sm color-text-muted p-4 border border-border-muted rounded-md"
     >
       No live demo for <code>{{ name }}</code>.
     </p>

@@ -5,8 +5,8 @@
 @scope (.akar-demo-ContextMenu) {
   .ContextMenuTrigger {
     display: block;
-    border: 2px white dashed;
-    color: white;
+    border: 2px var(--ui-color-border-accented) dashed;
+    color: var(--ui-color-text-muted);
     border-radius: 4px;
     font-size: 15px;
     user-select: none;
@@ -18,7 +18,8 @@
   .ContextMenuContent,
   .ContextMenuSubContent {
     min-width: 220px;
-    background-color: white;
+    background-color: var(--ui-color-bg);
+    border: 1px solid var(--ui-color-border);
     border-radius: 6px;
     overflow: hidden;
     padding: 5px;
@@ -60,7 +61,7 @@
   .ContextMenuRadioItem[data-highlighted],
   .ContextMenuSubTrigger[data-highlighted] {
     background-color: var(--grass-9);
-    color: var(--grass-1);
+    color: var(--ui-color-text-inverted);
   }
 
   .ContextMenuLabel {
@@ -91,7 +92,7 @@
     color: var(--mauve-11);
   }
   [data-highlighted] > .RightSlot {
-    color: white;
+    color: var(--ui-color-text-inverted);
   }
   [data-disabled] .RightSlot {
     color: var(--mauve-8);

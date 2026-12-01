@@ -6,13 +6,17 @@
   "author": "praburangki<https://github.com/praburangki>",
   "license": "MIT",
   "scripts": {
-    "dev": "nuxt dev",
+    "dev": "NODE_OPTIONS=\"--max-old-space-size=8192 ${NODE_OPTIONS:-}\" nuxt dev",
     "build": "NODE_OPTIONS='--max-old-space-size=8192' nuxt build",
-    "generate": "NODE_OPTIONS='--max-old-space-size=8192' nuxt generate",
+    "generate": "NODE_OPTIONS='--max-old-space-size=8192 --max-http-header-size=131072' nuxt generate",
     "prepare": "nuxt prepare",
     "typecheck": "nuxt typecheck",
     "lint": "eslint . --fix",
-    "check:docs": "node scripts/check-unocss-preset-docs.mjs"
+    "check:docs": "node scripts/check-unocss-preset-docs.mjs",
+    "akar:meta": "node scripts/akar-meta.mjs",
+    "akar:check": "node scripts/akar-docs-check.mjs",
+    "perkakas:functions": "node scripts/perkakas-functions.mjs",
+    "perkakas:check": "node scripts/perkakas-docs-check.mjs"
   },
   "devDependencies": {
     "@ai-sdk/vue": "catalog:",
@@ -77,6 +81,7 @@
     "valibot": "catalog:",
     "vue-component-meta": "catalog:",
     "vue-tsc": "catalog:",
+    "wrangler": "catalog:",
     "yup": "catalog:",
     "zod": "catalog:"
   }

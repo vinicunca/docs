@@ -50,12 +50,12 @@ jobs:
         shell: bash
         run: |
           case "$PACKAGE_ID" in
-            unocss-preset) name='@vinicunca/unocss-preset' ;;
-            unocss-variants) name='unocss-variants' ;;
-            akar) name='akar' ;;
-            pohon) name='pohon-ui' ;;
-            eslint) name='@vinicunca/eslint-config' ;;
-            perkakas) name='@vinicunca/perkakas' ;;
+            unocss-preset) name='@vinicunca/unocss-preset'; repo='vinicunca/unocss-preset-vinicunca' ;;
+            unocss-variants) name='unocss-variants'; repo='praburangki/unocss-variants' ;;
+            akar) name='akar'; repo='vinicunca/akar' ;;
+            pohon) name='pohon-ui'; repo='vinicunca/pohon' ;;
+            eslint) name='@vinicunca/eslint-config'; repo='vinicunca/eslint-config' ;;
+            perkakas) name='@vinicunca/perkakas'; repo='vinicunca/perkakas' ;;
             *) echo "::error::Unknown package ID: $PACKAGE_ID"; exit 1 ;;
           esac
           version="${RELEASE_TAG#v}"
@@ -65,6 +65,7 @@ jobs:
           fi
           {
             echo "name=$name"
+            echo "repo=$repo"
             echo "version=$version"
             echo "branch=package-release/$PACKAGE_ID-$version"
           } >> "$GITHUB_OUTPUT"
@@ -91,6 +92,44 @@ jobs:
       - name: Install dependencies
         run: pnpm install --no-frozen-lockfile
 
+      # npm ships no .vue files, so the API data is built from Akar's source at the tag
+      - name: Check out Akar at the release tag
+        if: env.PACKAGE_ID == 'akar'
+        uses: actions/checkout@v7
+        with:
+          repository: vinicunca/akar
+          ref: ${{ env.RELEASE_TAG }}
+          path: .akar-src
+
+      - name: Regenerate Akar API data
+        if: env.PACKAGE_ID == 'akar'
+        shell: bash
+        run: |
+          pnpm -C .akar-src install --frozen-lockfile
+          node scripts/akar-meta.mjs .akar-src --commit "$(git -C .akar-src rev-parse HEAD)"
+          node scripts/akar-docs-check.mjs --base HEAD > docs-check.md || true
+          cat docs-check.md
+
+      # TypeDoc reads the source (the bundled .d.ts would break every source link)
+      - name: Check out Perkakas at the release tag
+        if: env.PACKAGE_ID == 'perkakas'
+        uses: actions/checkout@v7
+        with:
+          repository: vinicunca/perkakas
+          ref: ${{ env.RELEASE_TAG }}
+          path: .perkakas-src
+
+      - name: Regenerate Perkakas function data
+        if: env.PACKAGE_ID == 'perkakas'
+        shell: bash
+        env:
+          PERKAKAS_SOURCE: .perkakas-src
+        run: |
+          pnpm -C .perkakas-src install --frozen-lockfile
+          node scripts/perkakas-functions.mjs
+          node scripts/perkakas-docs-check.mjs --base HEAD > docs-check.md
+          cat docs-check.md
+
       - name: Check documented classes
         id: check
         if: env.PACKAGE_ID == 'unocss-preset'
@@ -108,17 +147,26 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NAME: ${{ steps.package.outputs.name }}
+          REPO: ${{ steps.package.outputs.repo }}
           VERSION: ${{ steps.package.outputs.version }}
           BRANCH: ${{ steps.package.outputs.branch }}
           CHECK_RESULT: ${{ steps.check.outputs.result }}
         run: |
-          if git diff --quiet -- pnpm-workspace.yaml pnpm-lock.yaml; then
+          if git diff --quiet -- pnpm-workspace.yaml pnpm-lock.yaml app/data; then
             echo "$NAME is already pinned to $VERSION"
             exit 0
           fi
 
+          # The pin before the bump, to list the commits in between
+          old=$(git diff -U0 -- pnpm-workspace.yaml | sed -nE "s#^-  '?$NAME'?: [~^]?##p")
+          commits=''
+          if [[ -n "$old" ]]; then
+            commits=$(gh api "repos/$REPO/compare/v$old...$RELEASE_TAG" \
+              --jq '.commits[] | "- [`\(.sha[0:7])`](\(.html_url)) \(.commit.message | split("\n")[0])"' 2>/dev/null) || commits=''
+          fi
+
           git switch -c "$BRANCH"
-          git add pnpm-workspace.yaml pnpm-lock.yaml
+          git add pnpm-workspace.yaml pnpm-lock.yaml app/data
           git -c user.name='vinicunca-docs[bot]' -c user.email='actions@users.noreply.github.com' \
             commit -m "chore(deps): bump $NAME to $VERSION"
           git push --force origin "$BRANCH"
@@ -127,6 +175,20 @@ jobs:
             echo "Bumps \`$NAME\` to [\`$RELEASE_TAG\`](https://www.npmjs.com/package/$NAME/v/$VERSION)."
             echo
             echo "Review the release notes and update the matching docs pages in this PR before merging. Merging deploys the site."
+            echo
+            echo "What to regenerate and which pages to check: [\`PACKAGES.md#$PACKAGE_ID\`](https://github.com/$GITHUB_REPOSITORY/blob/$BRANCH/PACKAGES.md#$PACKAGE_ID)"
+            if [[ -n "$commits" ]]; then
+              echo
+              echo "<details><summary>Commits in $REPO v$old...$RELEASE_TAG</summary>"
+              echo
+              echo "$commits"
+              echo
+              echo '</details>'
+            fi
+            if [[ -f docs-check.md ]]; then
+              echo
+              cat docs-check.md
+            fi
             if [[ -n "$CHECK_RESULT" ]]; then
               echo
               echo "### Documented classes: $CHECK_RESULT"

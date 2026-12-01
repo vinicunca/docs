@@ -78,7 +78,7 @@ const options = [
                   <PIcon name="i-lucide-check" />
                 </ComboboxItemIndicator>
                 <span>
-                  {{ option }}
+                  {{ option.name }}
                 </span>
               </ComboboxItem>
             </ComboboxGroup>

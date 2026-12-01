@@ -242,9 +242,7 @@ Customize the handle by passing any element as the slot.
 
 ### SSR
 
-Splitter component heavily relies on unique `id`, however for Vue<3.4 we don't have a reliable way of generating [SSR-friendly `id`](https://github.com/vuejs/rfcs/discussions/557).
-
-Thus, if you are using Nuxt or other SSR framework, you are required to manually add the `id` for all Splitter components. Alternatively, you can wrap the component with `<ClientOnly>`.
+Splitter relies on unique `id`s, which Akar generates with Vue's `useId`. In Nuxt, pass Nuxt's `useId` through `ConfigProvider` (see [Server side rendering](/akar/guides/server-side-rendering)), or set the `id` of every Splitter part yourself, as below. Alternatively, you can wrap the component with `<ClientOnly>`.
 
 ```vue
 <template>

@@ -13,19 +13,19 @@ import { RovingFocusGroup, RovingFocusItem } from 'akar';
         class="flex gap-2 items-center"
       >
         <RovingFocusItem
-          class="font-medium px-4 py-2 rounded-lg bg-neutral-700 transition dark:color-white focus:bg-neutral-800 hover:bg-neutral-800"
+          class="color-[var(--ui-color-text-highlighted)] font-medium px-4 py-2 border border-[var(--ui-color-border)] rounded-lg bg-[var(--ui-color-bg-elevated)] transition focus:bg-[var(--ui-color-bg-accented)] hover:bg-[var(--ui-color-bg-accented)]"
           as="button"
         >
           Button 1
         </RovingFocusItem>
         <RovingFocusItem
-          class="font-medium px-4 py-2 rounded-lg bg-neutral-700 transition dark:color-white focus:bg-neutral-800 hover:bg-neutral-800"
+          class="color-[var(--ui-color-text-highlighted)] font-medium px-4 py-2 border border-[var(--ui-color-border)] rounded-lg bg-[var(--ui-color-bg-elevated)] transition focus:bg-[var(--ui-color-bg-accented)] hover:bg-[var(--ui-color-bg-accented)]"
           as="button"
         >
           Button 2
         </RovingFocusItem>
         <RovingFocusItem
-          class="font-medium px-4 py-2 rounded-lg bg-neutral-700 transition dark:color-white focus:bg-neutral-800 hover:bg-neutral-800"
+          class="color-[var(--ui-color-text-highlighted)] font-medium px-4 py-2 border border-[var(--ui-color-border)] rounded-lg bg-[var(--ui-color-bg-elevated)] transition focus:bg-[var(--ui-color-bg-accented)] hover:bg-[var(--ui-color-bg-accented)]"
           as="button"
         >
           Button 3

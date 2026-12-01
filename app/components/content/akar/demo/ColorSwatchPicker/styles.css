@@ -9,6 +9,7 @@
   }
 
   .swatch {
+    background-color: var(--akar-color-swatch-color);
     height: 32px;
     width: 32px;
     border-radius: 4px;
@@ -17,7 +18,7 @@
     cursor: pointer;
   }
 
-  .dark .swatch {
+  .dark :scope .swatch {
     box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.15);
   }
 

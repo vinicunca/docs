@@ -14,8 +14,7 @@ description: Generate random id
 
 1. Explicit ID passed to `useId(id)`.
 2. The `useId` function provided by `ConfigProvider`.
-3. Vue's native `useId` when available.
-4. Akar's fallback counter for older Vue versions.
+3. Vue's native `useId`.
 
 Use `ConfigProvider` when your framework provides its own SSR-stable ID source, such as Nuxt's `useId`.
 
@@ -24,7 +23,7 @@ Use `ConfigProvider` when your framework provides its own SSR-stable ID source, 
 ```ts
 import { useId } from 'akar';
 
-const buttonId = useId(); // reka-1
+const buttonId = useId(); // 'akar-' + the id from Vue's useId
 ```
 
 ```ts

@@ -618,28 +618,9 @@ See the W3C [Select-Only Combobox](https://www.w3.org/TR/wai-aria-practices/exam
 
 ::akar-keyboard
 ---
-data: []
+data: [{"keys":["Space"],"description":"When focus is on `SelectTrigger`, opens the select and focuses the selected item. When focus is on an item, selects the focused item."},{"keys":["Enter"],"description":"When focus is on `SelectTrigger`, opens the select and focuses the first item. When focus is on an item, selects the focused item."},{"keys":["ArrowDown"],"description":"When focus is on `SelectTrigger`, opens the select. When focus is on an item, moves focus to the next item."},{"keys":["ArrowUp"],"description":"When focus is on `SelectTrigger`, opens the select. When focus is on an item, moves focus to the previous item."},{"keys":["Esc"],"description":"Closes the select and moves focus to `SelectTrigger`."}]
 ---
-:: When focus is on an item, selects the focused item. ',
-    },
-    {
-      keys: ['Enter'],
-      description: ' When focus is on <Code>SelectTrigger</Code>, opens the select and focuses the first item. <br /> When focus is on an item, selects the focused item. ',
-    },
-    {
-      keys: ['ArrowDown'],
-      description: ' When focus is on <Code>SelectTrigger</Code>, opens the Select <br /> When focus is on an item, moves focus to the next item. ',
-    },
-    {
-      keys: ['ArrowUp'],
-      description: ' When focus is on <Code>SelectTrigger</Code>, opens the Select <br /> When focus is on an item, moves focus to the previous item. ',
-    },
-    {
-      keys: ['Esc'],
-      description: ' Closes the select and moves focus to <Code>SelectTrigger</Code>. ',
-    },
-  ]"
-/>
+::
 
 ### Labelling
 

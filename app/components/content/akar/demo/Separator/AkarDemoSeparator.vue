@@ -5,7 +5,7 @@ import './styles.css';
 
 <template>
   <div class="akar-demo akar-demo-Separator">
-    <div :style="{ width: '100%', maxWidth: 300, margin: '0 15px' }">
+    <div :style="{ width: '100%', maxWidth: '300px', margin: '0 15px' }">
       <div class="Text">
         Reka UI
       </div>

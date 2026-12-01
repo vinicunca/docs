@@ -15,8 +15,6 @@ links:
     to: "https://www.npmjs.com/package/akar"
     target: "_blank"
 ---
-:badge[Alpha]
-
 :akar-preview{name="Autocomplete"}
 
 ## Features

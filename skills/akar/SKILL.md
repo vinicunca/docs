@@ -5,7 +5,7 @@ description: Build accessible Vue components from Akar's unstyled primitives (a 
 
 # Akar
 
-Unstyled, accessible Vue 3 primitives, published as `akar`. A 1:1 fork of [Reka UI](https://reka-ui.com) (formerly Radix Vue): same part names, no prefix (`AccordionRoot`, `DialogTrigger`). The docs and this skill track **v2.0.20**. Peer dependency: `vue >= 3.4`.
+Unstyled, accessible Vue 3 primitives, published as `akar`. A 1:1 fork of [Reka UI](https://reka-ui.com) (formerly Radix Vue): same part names, no prefix (`AccordionRoot`, `DialogTrigger`). The docs and this skill track **v2.3.0**. Peer dependency: `vue >= 3.5.22`.
 
 ## Akar or Pohon UI
 
@@ -27,11 +27,13 @@ pnpm add akar
 | `akar` | Every component, composable (`useForwardPropsEmits`, `useId`, `useFilter`, ...) and type |
 | `akar/date` | Date helpers (`isBefore`, `createMonth`, `toDate`, ...) |
 | `akar/namespaced` | Multi-part objects: `import { Dialog } from 'akar/namespaced'`, then `<Dialog.Root>` |
-| `akar/nuxt` | Nuxt module: `modules: ['akar/nuxt']`, options under `akar: { prefix: '', components: true }` |
+| `akar/nuxt` | Nuxt module: `modules: ['akar/nuxt']`, options under `akar: { prefix: '', components: true, composables: true }` |
 | `akar/resolver` | unplugin-vue-components: `import AkarResolver from 'akar/resolver'` (default export), `resolvers: [AkarResolver()]` |
 | `akar/constant` | Component group lists (`components.dialog`, ...), the keys for opting groups in or out of the Nuxt module |
+| `akar/agent` | Opt-in AI agent bridge: `createAgent`, `AgentPlugin`, `useAgent`, `agentTools`, `registerTools` (WebMCP). See the [agents guide](https://vinicunca.dev/raw/akar/guides/agent.md) |
+| `akar/vapor` | Experimental: the same components compiled for Vue Vapor mode. Needs `vue >= 3.6.0-rc.16`, ESM, client only. See the [Vapor guide](https://vinicunca.dev/raw/akar/guides/vapor.md) |
 
-The Nuxt module and the resolver register **components only**, with no prefix by default. Import composables from `akar` yourself. Single-part components (`Label`, `Separator`, `Toggle`, `AspectRatio`, `ColorSwatch`, `VisuallyHidden`, `ConfigProvider`) have no namespaced object; import them from `akar`.
+Both register components with no prefix by default. The Nuxt module also auto-imports the composables (unprefixed, lowest priority, `useId` excluded); the resolver registers components only, so import composables from `akar` yourself. Single-part components (`Label`, `Separator`, `Toggle`, `AspectRatio`, `ColorSwatch`, `VisuallyHidden`, `ConfigProvider`) have no namespaced object; import them from `akar`.
 
 ## Core model
 
@@ -86,7 +88,7 @@ const open = ref(false);
 
 **Mounting.** Closed content unmounts after its exit animation. To keep it in the DOM, set `:unmount-on-hide="false"` on the Root (Dialog, Accordion, Collapsible, Tabs, NavigationMenu, Combobox, Autocomplete), or set `force-mount` on the part and own its visibility yourself (required for JS animation libraries).
 
-**App shell.** Wrap the app once in `ConfigProvider` for `dir` (RTL), `locale` (dates, numbers), `scroll-body` (body-lock padding), `teleport-to`, `nonce`, and `use-id`. In Nuxt, define `const useIdFunction = () => useId()` in `app.vue` and pass `:use-id="useIdFunction"` so generated IDs match between server and client.
+**App shell.** Wrap the app once in `ConfigProvider` for `dir` (RTL), `locale` (dates, numbers), `translations` (the built-in English screen-reader text, by key; `createDateSegmentTranslations(locale)` fills the date segment names), `scroll-body` (body-lock padding), `teleport-to`, `nonce`, and `use-id`. In Nuxt, define `const useIdFunction = () => useId()` in `app.vue` and pass `:use-id="useIdFunction"` so generated IDs match between server and client.
 
 ## Gotchas
 
@@ -119,4 +121,4 @@ Every docs page is available as Markdown at `https://vinicunca.dev/raw/akar/<sec
 - Installation: https://vinicunca.dev/raw/akar/overview/installation.md
 - Component index: https://vinicunca.dev/raw/akar/components.md
 - Utilities index: https://vinicunca.dev/raw/akar/utilities.md
-- Guides: [composition](https://vinicunca.dev/raw/akar/guides/composition.md), [styling](https://vinicunca.dev/raw/akar/guides/styling.md), [animation](https://vinicunca.dev/raw/akar/guides/animation.md), [controlled state](https://vinicunca.dev/raw/akar/guides/controlled-state.md), [i18n and RTL](https://vinicunca.dev/raw/akar/guides/i18n.md), [SSR](https://vinicunca.dev/raw/akar/guides/server-side-rendering.md), [virtualization](https://vinicunca.dev/raw/akar/guides/virtualization.md), [migration from Radix Vue or Reka](https://vinicunca.dev/raw/akar/guides/migration.md)
+- Guides: [composition](https://vinicunca.dev/raw/akar/guides/composition.md), [styling](https://vinicunca.dev/raw/akar/guides/styling.md), [animation](https://vinicunca.dev/raw/akar/guides/animation.md), [controlled state](https://vinicunca.dev/raw/akar/guides/controlled-state.md), [i18n and RTL](https://vinicunca.dev/raw/akar/guides/i18n.md), [SSR](https://vinicunca.dev/raw/akar/guides/server-side-rendering.md), [virtualization](https://vinicunca.dev/raw/akar/guides/virtualization.md), [Vapor mode](https://vinicunca.dev/raw/akar/guides/vapor.md), [AI agents](https://vinicunca.dev/raw/akar/guides/agent.md), [migration from Radix Vue or Reka](https://vinicunca.dev/raw/akar/guides/migration.md)

@@ -1,3 +1,5 @@
+@import '../_colors/grass.css';
+
 @scope (.akar-demo-Field) {
   .FieldRoot {
     display: flex;
@@ -9,34 +11,34 @@
   .FieldLabel {
     font-size: 14px;
     font-weight: 500;
-    color: white;
+    color: var(--ui-color-text-highlighted);
   }
 
   .FieldControl {
     border-radius: 6px;
-    border: 1px solid #404040;
-    background-color: #171717;
+    border: 1px solid var(--ui-color-border-accented);
+    background-color: var(--ui-color-bg);
     padding: 8px 12px;
     font-size: 14px;
-    color: white;
+    color: var(--ui-color-text-highlighted);
     outline: none;
   }
 
-  .FieldControl:focus {
-    box-shadow: 0 0 0 2px #10b981;
+  .FieldControl:focus-visible {
+    box-shadow: 0 0 0 2px var(--grass-7);
   }
 
   .FieldControl[data-invalid] {
-    border-color: #ef4444;
+    border-color: var(--ui-color-error);
   }
 
   .FieldDescription {
     font-size: 12px;
-    color: #a3a3a3;
+    color: var(--ui-color-text-dimmed);
   }
 
   .FieldError {
     font-size: 12px;
-    color: #ef4444;
+    color: var(--ui-color-error);
   }
 }

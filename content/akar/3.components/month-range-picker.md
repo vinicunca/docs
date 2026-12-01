@@ -13,8 +13,6 @@ links:
 ---
 ## Month Range Picker
 
-:badge[Alpha]
-
 :akar-preview{name="MonthRangePicker"}
 
 ## Features
@@ -227,6 +225,6 @@ data: [{"attribute":"[data-selected]","values":"Present when selected"},{"attrib
 
 ::akar-keyboard
 ---
-data: [{"keys":["Tab"],"description":"When focus moves onto the month range picker, focuses the first navigation button."},{"keys":["Space"],"description":" When the focus is on either `MonthRangePickerNext` or `MonthRangePickerPrev`, it navigates the calendar. Otherwise, it selects the month. "},{"keys":["Enter"],"description":" When the focus is on either `MonthRangePickerNext` or `MonthRangePickerPrev`, it navigates the calendar. Otherwise, it selects the month. "},{"keys":["ArrowLeft","ArrowRight","ArrowUp","ArrowDown"],"description":"When the focus is on `MonthRangePickerCellTrigger`, it navigates the months, changing the year if necessary."},{"keys":["PageUp"],"description":"When the focus is on `MonthRangePickerCellTrigger`, it navigates to the same month in the previous year."},{"keys":["PageDown"],"description":"When the focus is on `MonthRangePickerCellTrigger`, it navigates to the same month in the next year."},{"keys":["Escape"],"description":"Cancels the current range selection and restores the previous valid range."}]
+data: [{"keys":["Tab"],"description":"When focus moves onto the month range picker, focuses the first navigation button."},{"keys":["Space"],"description":" When the focus is on either `MonthRangePickerNext` or `MonthRangePickerPrev`, it navigates the calendar. Otherwise, it selects the month. "},{"keys":["Enter"],"description":" When the focus is on either `MonthRangePickerNext` or `MonthRangePickerPrev`, it navigates the calendar. Otherwise, it selects the month. "},{"keys":["ArrowLeft","ArrowRight","ArrowUp","ArrowDown"],"description":"When the focus is on `MonthRangePickerCellTrigger`, it navigates the months, changing the year if necessary."},{"keys":["Home"],"description":"When the focus is on `MonthRangePickerCellTrigger`, it moves focus to the first enabled month of the row."},{"keys":["End"],"description":"When the focus is on `MonthRangePickerCellTrigger`, it moves focus to the last enabled month of the row."},{"keys":["PageUp"],"description":"When the focus is on `MonthRangePickerCellTrigger`, it navigates to the same month in the previous year."},{"keys":["PageDown"],"description":"When the focus is on `MonthRangePickerCellTrigger`, it navigates to the same month in the next year."},{"keys":["Escape"],"description":"Cancels the current range selection and restores the previous valid range."}]
 ---
 ::

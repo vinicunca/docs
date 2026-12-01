@@ -13,8 +13,6 @@ links:
 ---
 ## Year Range Picker
 
-:badge[Alpha]
-
 :akar-preview{name="YearRangePicker"}
 
 ## Features
@@ -227,6 +225,6 @@ data: [{"attribute":"[data-selected]","values":"Present when selected"},{"attrib
 
 ::akar-keyboard
 ---
-data: [{"keys":["Tab"],"description":"When focus moves onto the year range picker, focuses the first navigation button."},{"keys":["Space"],"description":" When the focus is on either `YearRangePickerNext` or `YearRangePickerPrev`, it navigates the calendar. Otherwise, it selects the year. "},{"keys":["Enter"],"description":" When the focus is on either `YearRangePickerNext` or `YearRangePickerPrev`, it navigates the calendar. Otherwise, it selects the year. "},{"keys":["ArrowLeft","ArrowRight","ArrowUp","ArrowDown"],"description":"When the focus is on `YearRangePickerCellTrigger`, it navigates the years, changing the page if necessary."},{"keys":["PageUp"],"description":"When the focus is on `YearRangePickerCellTrigger`, it navigates to the previous page of years."},{"keys":["PageDown"],"description":"When the focus is on `YearRangePickerCellTrigger`, it navigates to the next page of years."},{"keys":["Escape"],"description":"Cancels the current range selection and restores the previous valid range."}]
+data: [{"keys":["Tab"],"description":"When focus moves onto the year range picker, focuses the first navigation button."},{"keys":["Space"],"description":" When the focus is on either `YearRangePickerNext` or `YearRangePickerPrev`, it navigates the calendar. Otherwise, it selects the year. "},{"keys":["Enter"],"description":" When the focus is on either `YearRangePickerNext` or `YearRangePickerPrev`, it navigates the calendar. Otherwise, it selects the year. "},{"keys":["ArrowLeft","ArrowRight","ArrowUp","ArrowDown"],"description":"When the focus is on `YearRangePickerCellTrigger`, it navigates the years, changing the page if necessary."},{"keys":["Home"],"description":"When the focus is on `YearRangePickerCellTrigger`, it moves focus to the first enabled year of the row."},{"keys":["End"],"description":"When the focus is on `YearRangePickerCellTrigger`, it moves focus to the last enabled year of the row."},{"keys":["PageUp"],"description":"When the focus is on `YearRangePickerCellTrigger`, it navigates to the previous page of years."},{"keys":["PageDown"],"description":"When the focus is on `YearRangePickerCellTrigger`, it navigates to the next page of years."},{"keys":["Escape"],"description":"Cancels the current range selection and restores the previous valid range."}]
 ---
 ::
