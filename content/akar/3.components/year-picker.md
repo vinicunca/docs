@@ -13,8 +13,6 @@ links:
 ---
 ## Year Picker
 
-:badge[Alpha]
-
 :akar-preview{name="YearPicker"}
 
 ## Features

@@ -13,8 +13,6 @@ links:
 ---
 ## Month Range Picker
 
-:badge[Alpha]
-
 :akar-preview{name="MonthRangePicker"}
 
 ## Features
