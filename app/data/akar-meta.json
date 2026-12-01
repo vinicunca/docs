@@ -1,9 +1,9 @@
 {
-  "version": "2.2.0",
-  "commit": "713b6e43f9d0ec0c2c21f2bdb3cd20b834850293",
+  "version": "2.3.0",
+  "commit": "9bd9c4d6c0440694d2f90124de92f79b78dc3c46",
   "components": {
     "AccordionContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Accordion/AccordionContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Accordion/AccordionContent.vue",
       "description": "",
       "props": [
         {
@@ -33,7 +33,7 @@
       "methods": []
     },
     "AccordionHeader": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Accordion/AccordionHeader.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Accordion/AccordionHeader.vue",
       "description": "",
       "props": [
         {
@@ -56,7 +56,7 @@
       "methods": []
     },
     "AccordionItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Accordion/AccordionItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Accordion/AccordionItem.vue",
       "description": "",
       "props": [
         {
@@ -95,7 +95,13 @@
           "description": "A string value for the accordion item. All items within an accordion should use a unique value."
         }
       ],
-      "emits": [],
+      "emits": [
+        {
+          "name": "update:open",
+          "type": "[value: boolean]",
+          "description": "Event handler called when a toggle asks for the item to open or close. The accordion's `modelValue` holds its open state."
+        }
+      ],
       "slots": [
         {
           "name": "open",
@@ -106,7 +112,7 @@
       "methods": []
     },
     "AccordionRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Accordion/AccordionRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Accordion/AccordionRoot.vue",
       "description": "",
       "props": [
         {
@@ -197,7 +203,7 @@
       "methods": []
     },
     "AccordionTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Accordion/AccordionTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Accordion/AccordionTrigger.vue",
       "description": "",
       "props": [
         {
@@ -220,7 +226,7 @@
       "methods": []
     },
     "AlertDialogAction": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/AlertDialog/AlertDialogAction.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/AlertDialog/AlertDialogAction.vue",
       "description": "",
       "props": [
         {
@@ -243,7 +249,7 @@
       "methods": []
     },
     "AlertDialogCancel": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/AlertDialog/AlertDialogCancel.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/AlertDialog/AlertDialogCancel.vue",
       "description": "",
       "props": [
         {
@@ -266,7 +272,7 @@
       "methods": []
     },
     "AlertDialogContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/AlertDialog/AlertDialogContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/AlertDialog/AlertDialogContent.vue",
       "description": "",
       "props": [
         {
@@ -334,7 +340,7 @@
       "methods": []
     },
     "AlertDialogDescription": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/AlertDialog/AlertDialogDescription.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/AlertDialog/AlertDialogDescription.vue",
       "description": "",
       "props": [
         {
@@ -357,7 +363,7 @@
       "methods": []
     },
     "AlertDialogOverlay": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/AlertDialog/AlertDialogOverlay.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/AlertDialog/AlertDialogOverlay.vue",
       "description": "",
       "props": [
         {
@@ -387,7 +393,7 @@
       "methods": []
     },
     "AlertDialogPortal": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/AlertDialog/AlertDialogPortal.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/AlertDialog/AlertDialogPortal.vue",
       "description": "",
       "props": [
         {
@@ -424,7 +430,7 @@
       "methods": []
     },
     "AlertDialogRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/AlertDialog/AlertDialogRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/AlertDialog/AlertDialogRoot.vue",
       "description": "",
       "props": [
         {
@@ -471,7 +477,7 @@
       "methods": []
     },
     "AlertDialogTitle": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/AlertDialog/AlertDialogTitle.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/AlertDialog/AlertDialogTitle.vue",
       "description": "",
       "props": [
         {
@@ -494,7 +500,7 @@
       "methods": []
     },
     "AlertDialogTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/AlertDialog/AlertDialogTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/AlertDialog/AlertDialogTrigger.vue",
       "description": "",
       "props": [
         {
@@ -517,7 +523,7 @@
       "methods": []
     },
     "AspectRatio": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/AspectRatio/AspectRatio.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/AspectRatio/AspectRatio.vue",
       "description": "",
       "props": [
         {
@@ -553,7 +559,7 @@
       "methods": []
     },
     "AutocompleteInput": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Autocomplete/AutocompleteInput.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Autocomplete/AutocompleteInput.vue",
       "description": "",
       "props": [
         {
@@ -603,7 +609,7 @@
       "methods": []
     },
     "AutocompleteRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Autocomplete/AutocompleteRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Autocomplete/AutocompleteRoot.vue",
       "description": "",
       "props": [
         {
@@ -751,7 +757,7 @@
       "methods": []
     },
     "AvatarFallback": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Avatar/AvatarFallback.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Avatar/AvatarFallback.vue",
       "description": "",
       "props": [
         {
@@ -781,7 +787,7 @@
       "methods": []
     },
     "AvatarImage": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Avatar/AvatarImage.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Avatar/AvatarImage.vue",
       "description": "",
       "props": [
         {
@@ -831,7 +837,7 @@
       "methods": []
     },
     "AvatarRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Avatar/AvatarRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Avatar/AvatarRoot.vue",
       "description": "",
       "props": [
         {
@@ -854,7 +860,7 @@
       "methods": []
     },
     "CalendarCell": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Calendar/CalendarCell.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Calendar/CalendarCell.vue",
       "description": "",
       "props": [
         {
@@ -884,7 +890,7 @@
       "methods": []
     },
     "CalendarCellTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Calendar/CalendarCellTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Calendar/CalendarCellTrigger.vue",
       "description": "",
       "props": [
         {
@@ -957,7 +963,7 @@
       "methods": []
     },
     "CalendarGrid": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Calendar/CalendarGrid.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Calendar/CalendarGrid.vue",
       "description": "",
       "props": [
         {
@@ -980,7 +986,7 @@
       "methods": []
     },
     "CalendarGridBody": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Calendar/CalendarGridBody.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Calendar/CalendarGridBody.vue",
       "description": "",
       "props": [
         {
@@ -1003,7 +1009,7 @@
       "methods": []
     },
     "CalendarGridHead": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Calendar/CalendarGridHead.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Calendar/CalendarGridHead.vue",
       "description": "",
       "props": [
         {
@@ -1026,7 +1032,7 @@
       "methods": []
     },
     "CalendarGridRow": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Calendar/CalendarGridRow.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Calendar/CalendarGridRow.vue",
       "description": "",
       "props": [
         {
@@ -1049,7 +1055,7 @@
       "methods": []
     },
     "CalendarHeadCell": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Calendar/CalendarHeadCell.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Calendar/CalendarHeadCell.vue",
       "description": "",
       "props": [
         {
@@ -1072,7 +1078,7 @@
       "methods": []
     },
     "CalendarHeader": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Calendar/CalendarHeader.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Calendar/CalendarHeader.vue",
       "description": "",
       "props": [
         {
@@ -1095,7 +1101,7 @@
       "methods": []
     },
     "CalendarHeading": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Calendar/CalendarHeading.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Calendar/CalendarHeading.vue",
       "description": "",
       "props": [
         {
@@ -1124,7 +1130,7 @@
       "methods": []
     },
     "CalendarNext": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Calendar/CalendarNext.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Calendar/CalendarNext.vue",
       "description": "",
       "props": [
         {
@@ -1160,7 +1166,7 @@
       "methods": []
     },
     "CalendarPrev": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Calendar/CalendarPrev.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Calendar/CalendarPrev.vue",
       "description": "",
       "props": [
         {
@@ -1196,7 +1202,7 @@
       "methods": []
     },
     "CalendarRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Calendar/CalendarRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Calendar/CalendarRoot.vue",
       "description": "",
       "props": [
         {
@@ -1434,7 +1440,7 @@
       "methods": []
     },
     "CarouselAutoplayToggle": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Carousel/CarouselAutoplayToggle.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Carousel/CarouselAutoplayToggle.vue",
       "description": "",
       "props": [
         {
@@ -1463,7 +1469,7 @@
       "methods": []
     },
     "CarouselContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Carousel/CarouselContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Carousel/CarouselContent.vue",
       "description": "",
       "props": [
         {
@@ -1486,7 +1492,7 @@
       "methods": []
     },
     "CarouselIndicator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Carousel/CarouselIndicator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Carousel/CarouselIndicator.vue",
       "description": "",
       "props": [
         {
@@ -1522,7 +1528,7 @@
       "methods": []
     },
     "CarouselIndicatorGroup": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Carousel/CarouselIndicatorGroup.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Carousel/CarouselIndicatorGroup.vue",
       "description": "",
       "props": [
         {
@@ -1545,7 +1551,7 @@
       "methods": []
     },
     "CarouselItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Carousel/CarouselItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Carousel/CarouselItem.vue",
       "description": "",
       "props": [
         {
@@ -1579,7 +1585,7 @@
       "methods": []
     },
     "CarouselNext": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Carousel/CarouselNext.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Carousel/CarouselNext.vue",
       "description": "",
       "props": [
         {
@@ -1602,7 +1608,7 @@
       "methods": []
     },
     "CarouselPrevious": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Carousel/CarouselPrevious.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Carousel/CarouselPrevious.vue",
       "description": "",
       "props": [
         {
@@ -1625,7 +1631,7 @@
       "methods": []
     },
     "CarouselRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Carousel/CarouselRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Carousel/CarouselRoot.vue",
       "description": "",
       "props": [
         {
@@ -1860,7 +1866,7 @@
       "methods": []
     },
     "CarouselViewport": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Carousel/CarouselViewport.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Carousel/CarouselViewport.vue",
       "description": "",
       "props": [
         {
@@ -1883,7 +1889,7 @@
       "methods": []
     },
     "CheckboxGroupRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Checkbox/CheckboxGroupRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Checkbox/CheckboxGroupRoot.vue",
       "description": "",
       "props": [
         {
@@ -1989,7 +1995,7 @@
       "methods": []
     },
     "CheckboxIndicator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Checkbox/CheckboxIndicator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Checkbox/CheckboxIndicator.vue",
       "description": "",
       "props": [
         {
@@ -2019,7 +2025,7 @@
       "methods": []
     },
     "CheckboxRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Checkbox/CheckboxRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Checkbox/CheckboxRoot.vue",
       "description": "",
       "props": [
         {
@@ -2129,7 +2135,7 @@
       "methods": []
     },
     "CollapsibleContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Collapsible/CollapsibleContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Collapsible/CollapsibleContent.vue",
       "description": "",
       "props": [
         {
@@ -2165,7 +2171,7 @@
       "methods": []
     },
     "CollapsibleRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Collapsible/CollapsibleRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Collapsible/CollapsibleRoot.vue",
       "description": "",
       "props": [
         {
@@ -2228,7 +2234,7 @@
       "methods": []
     },
     "CollapsibleTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Collapsible/CollapsibleTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Collapsible/CollapsibleTrigger.vue",
       "description": "",
       "props": [
         {
@@ -2251,7 +2257,7 @@
       "methods": []
     },
     "ColorAreaArea": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ColorArea/ColorAreaArea.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ColorArea/ColorAreaArea.vue",
       "description": "",
       "props": [
         {
@@ -2274,7 +2280,7 @@
       "methods": []
     },
     "ColorAreaRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ColorArea/ColorAreaRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ColorArea/ColorAreaRoot.vue",
       "description": "",
       "props": [
         {
@@ -2394,7 +2400,7 @@
       "methods": []
     },
     "ColorAreaThumb": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ColorArea/ColorAreaThumb.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ColorArea/ColorAreaThumb.vue",
       "description": "",
       "props": [
         {
@@ -2417,7 +2423,7 @@
       "methods": []
     },
     "ColorFieldInput": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ColorField/ColorFieldInput.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ColorField/ColorFieldInput.vue",
       "description": "",
       "props": [
         {
@@ -2440,7 +2446,7 @@
       "methods": []
     },
     "ColorFieldRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ColorField/ColorFieldRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ColorField/ColorFieldRoot.vue",
       "description": "",
       "props": [
         {
@@ -2558,7 +2564,7 @@
       "methods": []
     },
     "ColorSliderRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ColorSlider/ColorSliderRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ColorSlider/ColorSliderRoot.vue",
       "description": "",
       "props": [
         {
@@ -2679,7 +2685,7 @@
       "methods": []
     },
     "ColorSliderThumb": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ColorSlider/ColorSliderThumb.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ColorSlider/ColorSliderThumb.vue",
       "description": "",
       "props": [
         {
@@ -2713,7 +2719,7 @@
       "methods": []
     },
     "ColorSliderTrack": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ColorSlider/ColorSliderTrack.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ColorSlider/ColorSliderTrack.vue",
       "description": "",
       "props": [
         {
@@ -2736,7 +2742,7 @@
       "methods": []
     },
     "ColorSwatch": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ColorSwatch/ColorSwatch.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ColorSwatch/ColorSwatch.vue",
       "description": "",
       "props": [
         {
@@ -2784,7 +2790,7 @@
       "methods": []
     },
     "ColorSwatchPickerItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ColorSwatchPicker/ColorSwatchPickerItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ColorSwatchPicker/ColorSwatchPickerItem.vue",
       "description": "",
       "props": [
         {
@@ -2833,7 +2839,7 @@
       "methods": []
     },
     "ColorSwatchPickerItemIndicator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ColorSwatchPicker/ColorSwatchPickerItemIndicator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ColorSwatchPicker/ColorSwatchPickerItemIndicator.vue",
       "description": "",
       "props": [
         {
@@ -2863,7 +2869,7 @@
       "methods": []
     },
     "ColorSwatchPickerItemSwatch": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ColorSwatchPicker/ColorSwatchPickerItemSwatch.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ColorSwatchPicker/ColorSwatchPickerItemSwatch.vue",
       "description": "",
       "props": [
         {
@@ -2893,7 +2899,7 @@
       "methods": []
     },
     "ColorSwatchPickerRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ColorSwatchPicker/ColorSwatchPickerRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ColorSwatchPicker/ColorSwatchPickerRoot.vue",
       "description": "",
       "props": [
         {
@@ -3032,7 +3038,7 @@
       "methods": []
     },
     "ComboboxAnchor": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Combobox/ComboboxAnchor.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Combobox/ComboboxAnchor.vue",
       "description": "",
       "props": [
         {
@@ -3062,7 +3068,7 @@
       "methods": []
     },
     "ComboboxArrow": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Combobox/ComboboxArrow.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Combobox/ComboboxArrow.vue",
       "description": "",
       "props": [
         {
@@ -3106,7 +3112,7 @@
       "methods": []
     },
     "ComboboxCancel": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Combobox/ComboboxCancel.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Combobox/ComboboxCancel.vue",
       "description": "",
       "props": [
         {
@@ -3129,7 +3135,7 @@
       "methods": []
     },
     "ComboboxContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Combobox/ComboboxContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Combobox/ComboboxContent.vue",
       "description": "",
       "props": [
         {
@@ -3355,7 +3361,7 @@
       "methods": []
     },
     "ComboboxEmpty": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Combobox/ComboboxEmpty.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Combobox/ComboboxEmpty.vue",
       "description": "",
       "props": [
         {
@@ -3378,7 +3384,7 @@
       "methods": []
     },
     "ComboboxGroup": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Combobox/ComboboxGroup.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Combobox/ComboboxGroup.vue",
       "description": "",
       "props": [
         {
@@ -3401,7 +3407,7 @@
       "methods": []
     },
     "ComboboxInput": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Combobox/ComboboxInput.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Combobox/ComboboxInput.vue",
       "description": "",
       "props": [
         {
@@ -3465,7 +3471,7 @@
       "methods": []
     },
     "ComboboxItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Combobox/ComboboxItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Combobox/ComboboxItem.vue",
       "description": "",
       "props": [
         {
@@ -3521,7 +3527,7 @@
       "methods": []
     },
     "ComboboxItemIndicator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Combobox/ComboboxItemIndicator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Combobox/ComboboxItemIndicator.vue",
       "description": "",
       "props": [
         {
@@ -3551,7 +3557,7 @@
       "methods": []
     },
     "ComboboxLabel": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Combobox/ComboboxLabel.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Combobox/ComboboxLabel.vue",
       "description": "",
       "props": [
         {
@@ -3581,7 +3587,7 @@
       "methods": []
     },
     "ComboboxPortal": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Combobox/ComboboxPortal.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Combobox/ComboboxPortal.vue",
       "description": "",
       "props": [
         {
@@ -3618,7 +3624,7 @@
       "methods": []
     },
     "ComboboxRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Combobox/ComboboxRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Combobox/ComboboxRoot.vue",
       "description": "",
       "props": [
         {
@@ -3820,7 +3826,7 @@
       "methods": []
     },
     "ComboboxSeparator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Combobox/ComboboxSeparator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Combobox/ComboboxSeparator.vue",
       "description": "",
       "props": [
         {
@@ -3843,7 +3849,7 @@
       "methods": []
     },
     "ComboboxTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Combobox/ComboboxTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Combobox/ComboboxTrigger.vue",
       "description": "",
       "props": [
         {
@@ -3873,7 +3879,7 @@
       "methods": []
     },
     "ComboboxViewport": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Combobox/ComboboxViewport.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Combobox/ComboboxViewport.vue",
       "description": "",
       "props": [
         {
@@ -3903,7 +3909,7 @@
       "methods": []
     },
     "ComboboxVirtualizer": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Combobox/ComboboxVirtualizer.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Combobox/ComboboxVirtualizer.vue",
       "description": "",
       "props": [
         {
@@ -3956,7 +3962,7 @@
       "methods": []
     },
     "ConfigProvider": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ConfigProvider/ConfigProvider.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ConfigProvider/ConfigProvider.vue",
       "description": "",
       "props": [
         {
@@ -3995,6 +4001,13 @@
           "description": "The global default teleport target for all portalled primitives (e.g. `Dialog`, `Popover`, `Tooltip`).\nIndividual `*Portal` components can still override this via their own `to` prop.\nUseful when rendering inside a custom element / shadow DOM."
         },
         {
+          "name": "translations",
+          "type": "Partial<Translations>",
+          "required": false,
+          "default": null,
+          "description": "The text the primitives give to assistive technology on their own, by key, in place of the built-in English:\na string, with a `{name}` placeholder for each value the message is given, or a function of those values.\nKeys that are left out keep the text of the nearest `ConfigProvider` above, then the built-in one.\nA label passed to a part itself (an `aria-label`, or a prop such as `calendarLabel`) still wins."
+        },
+        {
           "name": "useId",
           "type": "(() => string)",
           "required": false,
@@ -4007,7 +4020,7 @@
       "methods": []
     },
     "ContextMenuArrow": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ContextMenu/ContextMenuArrow.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ContextMenu/ContextMenuArrow.vue",
       "description": "",
       "props": [
         {
@@ -4051,7 +4064,7 @@
       "methods": []
     },
     "ContextMenuCheckboxItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ContextMenu/ContextMenuCheckboxItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ContextMenu/ContextMenuCheckboxItem.vue",
       "description": "",
       "props": [
         {
@@ -4117,7 +4130,7 @@
       "methods": []
     },
     "ContextMenuContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ContextMenu/ContextMenuContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ContextMenu/ContextMenuContent.vue",
       "description": "",
       "props": [
         {
@@ -4297,7 +4310,7 @@
       "methods": []
     },
     "ContextMenuGroup": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ContextMenu/ContextMenuGroup.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ContextMenu/ContextMenuGroup.vue",
       "description": "",
       "props": [
         {
@@ -4320,7 +4333,7 @@
       "methods": []
     },
     "ContextMenuItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ContextMenu/ContextMenuItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ContextMenu/ContextMenuItem.vue",
       "description": "",
       "props": [
         {
@@ -4363,7 +4376,7 @@
       "methods": []
     },
     "ContextMenuItemIndicator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ContextMenu/ContextMenuItemIndicator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ContextMenu/ContextMenuItemIndicator.vue",
       "description": "",
       "props": [
         {
@@ -4393,7 +4406,7 @@
       "methods": []
     },
     "ContextMenuLabel": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ContextMenu/ContextMenuLabel.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ContextMenu/ContextMenuLabel.vue",
       "description": "",
       "props": [
         {
@@ -4416,7 +4429,7 @@
       "methods": []
     },
     "ContextMenuPortal": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ContextMenu/ContextMenuPortal.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ContextMenu/ContextMenuPortal.vue",
       "description": "",
       "props": [
         {
@@ -4453,7 +4466,7 @@
       "methods": []
     },
     "ContextMenuRadioGroup": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ContextMenu/ContextMenuRadioGroup.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ContextMenu/ContextMenuRadioGroup.vue",
       "description": "",
       "props": [
         {
@@ -4489,7 +4502,7 @@
       "methods": []
     },
     "ContextMenuRadioItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ContextMenu/ContextMenuRadioItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ContextMenu/ContextMenuRadioItem.vue",
       "description": "",
       "props": [
         {
@@ -4545,7 +4558,7 @@
       "methods": []
     },
     "ContextMenuRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ContextMenu/ContextMenuRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ContextMenu/ContextMenuRoot.vue",
       "description": "",
       "props": [
         {
@@ -4595,7 +4608,7 @@
       "methods": []
     },
     "ContextMenuSeparator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ContextMenu/ContextMenuSeparator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ContextMenu/ContextMenuSeparator.vue",
       "description": "",
       "props": [
         {
@@ -4618,7 +4631,7 @@
       "methods": []
     },
     "ContextMenuSub": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ContextMenu/ContextMenuSub.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ContextMenu/ContextMenuSub.vue",
       "description": "",
       "props": [
         {
@@ -4653,7 +4666,7 @@
       "methods": []
     },
     "ContextMenuSubContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ContextMenu/ContextMenuSubContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ContextMenu/ContextMenuSubContent.vue",
       "description": "",
       "props": [
         {
@@ -4859,7 +4872,7 @@
       "methods": []
     },
     "ContextMenuSubTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ContextMenu/ContextMenuSubTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ContextMenu/ContextMenuSubTrigger.vue",
       "description": "",
       "props": [
         {
@@ -4903,7 +4916,7 @@
       "methods": []
     },
     "ContextMenuTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ContextMenu/ContextMenuTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ContextMenu/ContextMenuTrigger.vue",
       "description": "",
       "props": [
         {
@@ -4933,7 +4946,7 @@
       "methods": []
     },
     "DateFieldInput": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateField/DateFieldInput.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateField/DateFieldInput.vue",
       "description": "",
       "props": [
         {
@@ -4963,7 +4976,7 @@
       "methods": []
     },
     "DateFieldRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateField/DateFieldRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateField/DateFieldRoot.vue",
       "description": "",
       "props": [
         {
@@ -5152,7 +5165,7 @@
       ]
     },
     "DatePickerAnchor": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerAnchor.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerAnchor.vue",
       "description": "",
       "props": [
         {
@@ -5182,7 +5195,7 @@
       "methods": []
     },
     "DatePickerArrow": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerArrow.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerArrow.vue",
       "description": "",
       "props": [
         {
@@ -5226,7 +5239,7 @@
       "methods": []
     },
     "DatePickerCalendar": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerCalendar.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerCalendar.vue",
       "description": "",
       "props": [],
       "emits": [],
@@ -5234,38 +5247,38 @@
         {
           "name": "date",
           "type": "DateValue",
-          "description": ""
+          "description": "The current date of the placeholder"
         },
         {
           "name": "grid",
           "type": "Grid<DateValue>[]",
-          "description": ""
+          "description": "The grid of dates"
         },
         {
           "name": "weekDays",
           "type": "string[]",
-          "description": ""
+          "description": "The days of the week"
         },
         {
           "name": "weekStartsOn",
           "type": "0 | 1 | 2 | 3 | 4 | 5 | 6",
-          "description": ""
+          "description": "The start of the week"
         },
         {
           "name": "locale",
           "type": "string",
-          "description": ""
+          "description": "The calendar locale"
         },
         {
           "name": "fixedWeeks",
           "type": "boolean",
-          "description": ""
+          "description": "Whether or not to always display 6 weeks in the calendar"
         }
       ],
       "methods": []
     },
     "DatePickerCell": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerCell.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerCell.vue",
       "description": "",
       "props": [
         {
@@ -5295,7 +5308,7 @@
       "methods": []
     },
     "DatePickerCellTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerCellTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerCellTrigger.vue",
       "description": "",
       "props": [
         {
@@ -5368,7 +5381,7 @@
       "methods": []
     },
     "DatePickerClose": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerClose.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerClose.vue",
       "description": "",
       "props": [
         {
@@ -5391,7 +5404,7 @@
       "methods": []
     },
     "DatePickerContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerContent.vue",
       "description": "",
       "props": [
         {
@@ -5613,7 +5626,7 @@
       "methods": []
     },
     "DatePickerField": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerField.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerField.vue",
       "description": "",
       "props": [],
       "emits": [],
@@ -5632,7 +5645,7 @@
       "methods": []
     },
     "DatePickerGrid": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerGrid.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerGrid.vue",
       "description": "",
       "props": [
         {
@@ -5655,7 +5668,7 @@
       "methods": []
     },
     "DatePickerGridBody": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerGridBody.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerGridBody.vue",
       "description": "",
       "props": [
         {
@@ -5678,7 +5691,7 @@
       "methods": []
     },
     "DatePickerGridHead": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerGridHead.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerGridHead.vue",
       "description": "",
       "props": [
         {
@@ -5701,7 +5714,7 @@
       "methods": []
     },
     "DatePickerGridRow": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerGridRow.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerGridRow.vue",
       "description": "",
       "props": [
         {
@@ -5724,7 +5737,7 @@
       "methods": []
     },
     "DatePickerHeadCell": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerHeadCell.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerHeadCell.vue",
       "description": "",
       "props": [
         {
@@ -5747,7 +5760,7 @@
       "methods": []
     },
     "DatePickerHeader": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerHeader.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerHeader.vue",
       "description": "",
       "props": [
         {
@@ -5770,7 +5783,7 @@
       "methods": []
     },
     "DatePickerHeading": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerHeading.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerHeading.vue",
       "description": "",
       "props": [
         {
@@ -5799,7 +5812,7 @@
       "methods": []
     },
     "DatePickerInput": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerInput.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerInput.vue",
       "description": "",
       "props": [
         {
@@ -5829,7 +5842,7 @@
       "methods": []
     },
     "DatePickerNext": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerNext.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerNext.vue",
       "description": "",
       "props": [
         {
@@ -5865,7 +5878,7 @@
       "methods": []
     },
     "DatePickerPrev": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerPrev.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerPrev.vue",
       "description": "",
       "props": [
         {
@@ -5901,7 +5914,7 @@
       "methods": []
     },
     "DatePickerRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerRoot.vue",
       "description": "",
       "props": [
         {
@@ -6136,7 +6149,7 @@
       "methods": []
     },
     "DatePickerTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DatePicker/DatePickerTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DatePicker/DatePickerTrigger.vue",
       "description": "",
       "props": [
         {
@@ -6159,7 +6172,7 @@
       "methods": []
     },
     "DateRangeFieldInput": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangeField/DateRangeFieldInput.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangeField/DateRangeFieldInput.vue",
       "description": "",
       "props": [
         {
@@ -6196,7 +6209,7 @@
       "methods": []
     },
     "DateRangeFieldRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangeField/DateRangeFieldRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangeField/DateRangeFieldRoot.vue",
       "description": "",
       "props": [
         {
@@ -6378,7 +6391,7 @@
       ]
     },
     "DateRangePickerAnchor": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerAnchor.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerAnchor.vue",
       "description": "",
       "props": [
         {
@@ -6408,7 +6421,7 @@
       "methods": []
     },
     "DateRangePickerArrow": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerArrow.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerArrow.vue",
       "description": "",
       "props": [
         {
@@ -6452,7 +6465,7 @@
       "methods": []
     },
     "DateRangePickerCalendar": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerCalendar.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerCalendar.vue",
       "description": "",
       "props": [],
       "emits": [],
@@ -6460,38 +6473,38 @@
         {
           "name": "date",
           "type": "DateValue",
-          "description": ""
+          "description": "The current date of the placeholder"
         },
         {
           "name": "grid",
           "type": "Grid<DateValue>[]",
-          "description": ""
+          "description": "The grid of dates"
         },
         {
           "name": "weekDays",
           "type": "string[]",
-          "description": ""
+          "description": "The days of the week"
         },
         {
           "name": "weekStartsOn",
           "type": "0 | 1 | 2 | 3 | 4 | 5 | 6",
-          "description": ""
+          "description": "The start of the week"
         },
         {
           "name": "locale",
           "type": "string",
-          "description": ""
+          "description": "The calendar locale"
         },
         {
           "name": "fixedWeeks",
           "type": "boolean",
-          "description": ""
+          "description": "Whether or not to always display 6 weeks in the calendar"
         }
       ],
       "methods": []
     },
     "DateRangePickerCell": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerCell.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerCell.vue",
       "description": "",
       "props": [
         {
@@ -6521,7 +6534,7 @@
       "methods": []
     },
     "DateRangePickerCellTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerCellTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerCellTrigger.vue",
       "description": "",
       "props": [
         {
@@ -6619,7 +6632,7 @@
       "methods": []
     },
     "DateRangePickerClose": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerClose.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerClose.vue",
       "description": "",
       "props": [
         {
@@ -6642,7 +6655,7 @@
       "methods": []
     },
     "DateRangePickerContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerContent.vue",
       "description": "",
       "props": [
         {
@@ -6864,7 +6877,7 @@
       "methods": []
     },
     "DateRangePickerField": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerField.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerField.vue",
       "description": "",
       "props": [],
       "emits": [],
@@ -6883,7 +6896,7 @@
       "methods": []
     },
     "DateRangePickerGrid": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerGrid.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerGrid.vue",
       "description": "",
       "props": [
         {
@@ -6906,7 +6919,7 @@
       "methods": []
     },
     "DateRangePickerGridBody": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerGridBody.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerGridBody.vue",
       "description": "",
       "props": [
         {
@@ -6929,7 +6942,7 @@
       "methods": []
     },
     "DateRangePickerGridHead": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerGridHead.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerGridHead.vue",
       "description": "",
       "props": [
         {
@@ -6952,7 +6965,7 @@
       "methods": []
     },
     "DateRangePickerGridRow": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerGridRow.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerGridRow.vue",
       "description": "",
       "props": [
         {
@@ -6975,7 +6988,7 @@
       "methods": []
     },
     "DateRangePickerHeadCell": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerHeadCell.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerHeadCell.vue",
       "description": "",
       "props": [
         {
@@ -6998,7 +7011,7 @@
       "methods": []
     },
     "DateRangePickerHeader": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerHeader.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerHeader.vue",
       "description": "",
       "props": [
         {
@@ -7021,7 +7034,7 @@
       "methods": []
     },
     "DateRangePickerHeading": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerHeading.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerHeading.vue",
       "description": "",
       "props": [
         {
@@ -7050,7 +7063,7 @@
       "methods": []
     },
     "DateRangePickerInput": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerInput.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerInput.vue",
       "description": "",
       "props": [
         {
@@ -7087,7 +7100,7 @@
       "methods": []
     },
     "DateRangePickerNext": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerNext.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerNext.vue",
       "description": "",
       "props": [
         {
@@ -7123,7 +7136,7 @@
       "methods": []
     },
     "DateRangePickerPrev": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerPrev.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerPrev.vue",
       "description": "",
       "props": [
         {
@@ -7159,7 +7172,7 @@
       "methods": []
     },
     "DateRangePickerRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerRoot.vue",
       "description": "",
       "props": [
         {
@@ -7431,7 +7444,7 @@
       "methods": []
     },
     "DateRangePickerTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DateRangePicker/DateRangePickerTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DateRangePicker/DateRangePickerTrigger.vue",
       "description": "",
       "props": [
         {
@@ -7454,7 +7467,7 @@
       "methods": []
     },
     "DialogClose": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Dialog/DialogClose.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Dialog/DialogClose.vue",
       "description": "",
       "props": [
         {
@@ -7477,7 +7490,7 @@
       "methods": []
     },
     "DialogContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Dialog/DialogContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Dialog/DialogContent.vue",
       "description": "",
       "props": [
         {
@@ -7545,7 +7558,7 @@
       "methods": []
     },
     "DialogDescription": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Dialog/DialogDescription.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Dialog/DialogDescription.vue",
       "description": "",
       "props": [
         {
@@ -7568,7 +7581,7 @@
       "methods": []
     },
     "DialogOverlay": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Dialog/DialogOverlay.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Dialog/DialogOverlay.vue",
       "description": "",
       "props": [
         {
@@ -7598,7 +7611,7 @@
       "methods": []
     },
     "DialogPortal": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Dialog/DialogPortal.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Dialog/DialogPortal.vue",
       "description": "",
       "props": [
         {
@@ -7635,7 +7648,7 @@
       "methods": []
     },
     "DialogRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Dialog/DialogRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Dialog/DialogRoot.vue",
       "description": "",
       "props": [
         {
@@ -7689,7 +7702,7 @@
       "methods": []
     },
     "DialogTitle": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Dialog/DialogTitle.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Dialog/DialogTitle.vue",
       "description": "",
       "props": [
         {
@@ -7712,7 +7725,7 @@
       "methods": []
     },
     "DialogTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Dialog/DialogTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Dialog/DialogTrigger.vue",
       "description": "",
       "props": [
         {
@@ -7735,7 +7748,7 @@
       "methods": []
     },
     "DrawerClose": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Drawer/DrawerClose.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Drawer/DrawerClose.vue",
       "description": "",
       "props": [
         {
@@ -7758,7 +7771,7 @@
       "methods": []
     },
     "DrawerContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Drawer/DrawerContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Drawer/DrawerContent.vue",
       "description": "",
       "props": [
         {
@@ -7840,7 +7853,7 @@
       "methods": []
     },
     "DrawerDescription": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Drawer/DrawerDescription.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Drawer/DrawerDescription.vue",
       "description": "",
       "props": [
         {
@@ -7863,7 +7876,7 @@
       "methods": []
     },
     "DrawerHandle": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Drawer/DrawerHandle.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Drawer/DrawerHandle.vue",
       "description": "",
       "props": [
         {
@@ -7886,7 +7899,7 @@
       "methods": []
     },
     "DrawerIndent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Drawer/DrawerIndent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Drawer/DrawerIndent.vue",
       "description": "",
       "props": [
         {
@@ -7909,7 +7922,7 @@
       "methods": []
     },
     "DrawerIndentBackground": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Drawer/DrawerIndentBackground.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Drawer/DrawerIndentBackground.vue",
       "description": "",
       "props": [
         {
@@ -7932,7 +7945,7 @@
       "methods": []
     },
     "DrawerOverlay": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Drawer/DrawerOverlay.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Drawer/DrawerOverlay.vue",
       "description": "",
       "props": [
         {
@@ -7969,7 +7982,7 @@
       "methods": []
     },
     "DrawerPortal": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Drawer/DrawerPortal.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Drawer/DrawerPortal.vue",
       "description": "",
       "props": [
         {
@@ -8006,7 +8019,7 @@
       "methods": []
     },
     "DrawerProvider": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Drawer/DrawerProvider.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Drawer/DrawerProvider.vue",
       "description": "",
       "props": [],
       "emits": [],
@@ -8014,7 +8027,7 @@
       "methods": []
     },
     "DrawerRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Drawer/DrawerRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Drawer/DrawerRoot.vue",
       "description": "",
       "props": [
         {
@@ -8022,14 +8035,14 @@
           "type": "boolean",
           "required": false,
           "default": "false",
-          "description": ""
+          "description": "The open state of the drawer when it is initially rendered. Use when you do not need to control its open state."
         },
         {
           "name": "defaultSnapPoint",
           "type": "null | string | number",
           "required": false,
           "default": null,
-          "description": ""
+          "description": "The snap point that is active when the drawer is initially rendered. Use when you do not need to control the active snap point."
         },
         {
           "name": "modal",
@@ -8043,14 +8056,14 @@
           "type": "boolean",
           "required": false,
           "default": null,
-          "description": "v-model:open"
+          "description": "The controlled open state of the drawer. Can be bound as `v-model:open`."
         },
         {
           "name": "snapPoint",
           "type": "null | string | number",
           "required": false,
           "default": null,
-          "description": "v-model:snapPoint"
+          "description": "The controlled active snap point. Can be bound as `v-model:snapPoint`."
         },
         {
           "name": "snapPoints",
@@ -8088,25 +8101,25 @@
         {
           "name": "update:snapPoint",
           "type": "[value: DrawerSnapPoint | null]",
-          "description": ""
+          "description": "Event handler called when the active snap point changes."
         }
       ],
       "slots": [
         {
           "name": "open",
           "type": "boolean",
-          "description": ""
+          "description": "Current open state"
         },
         {
           "name": "close",
           "type": "(): void",
-          "description": ""
+          "description": "Close the drawer"
         }
       ],
       "methods": []
     },
     "DrawerSwipeArea": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Drawer/DrawerSwipeArea.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Drawer/DrawerSwipeArea.vue",
       "description": "",
       "props": [
         {
@@ -8143,7 +8156,7 @@
       "methods": []
     },
     "DrawerTitle": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Drawer/DrawerTitle.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Drawer/DrawerTitle.vue",
       "description": "",
       "props": [
         {
@@ -8166,7 +8179,7 @@
       "methods": []
     },
     "DrawerTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Drawer/DrawerTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Drawer/DrawerTrigger.vue",
       "description": "",
       "props": [
         {
@@ -8189,7 +8202,7 @@
       "methods": []
     },
     "DrawerViewport": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Drawer/DrawerViewport.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Drawer/DrawerViewport.vue",
       "description": "",
       "props": [
         {
@@ -8212,7 +8225,7 @@
       "methods": []
     },
     "DrawerVirtualKeyboardProvider": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Drawer/DrawerVirtualKeyboardProvider.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Drawer/DrawerVirtualKeyboardProvider.vue",
       "description": "",
       "props": [],
       "emits": [],
@@ -8220,7 +8233,7 @@
       "methods": []
     },
     "DropdownMenuArrow": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DropdownMenu/DropdownMenuArrow.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DropdownMenu/DropdownMenuArrow.vue",
       "description": "",
       "props": [
         {
@@ -8264,7 +8277,7 @@
       "methods": []
     },
     "DropdownMenuCheckboxItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DropdownMenu/DropdownMenuCheckboxItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DropdownMenu/DropdownMenuCheckboxItem.vue",
       "description": "",
       "props": [
         {
@@ -8330,7 +8343,7 @@
       "methods": []
     },
     "DropdownMenuContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DropdownMenu/DropdownMenuContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DropdownMenu/DropdownMenuContent.vue",
       "description": "",
       "props": [
         {
@@ -8545,7 +8558,7 @@
       "methods": []
     },
     "DropdownMenuFilter": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DropdownMenu/DropdownMenuFilter.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DropdownMenu/DropdownMenuFilter.vue",
       "description": "",
       "props": [
         {
@@ -8601,7 +8614,7 @@
       "methods": []
     },
     "DropdownMenuGroup": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DropdownMenu/DropdownMenuGroup.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DropdownMenu/DropdownMenuGroup.vue",
       "description": "",
       "props": [
         {
@@ -8624,7 +8637,7 @@
       "methods": []
     },
     "DropdownMenuItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DropdownMenu/DropdownMenuItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DropdownMenu/DropdownMenuItem.vue",
       "description": "",
       "props": [
         {
@@ -8667,7 +8680,7 @@
       "methods": []
     },
     "DropdownMenuItemIndicator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DropdownMenu/DropdownMenuItemIndicator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DropdownMenu/DropdownMenuItemIndicator.vue",
       "description": "",
       "props": [
         {
@@ -8697,7 +8710,7 @@
       "methods": []
     },
     "DropdownMenuLabel": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DropdownMenu/DropdownMenuLabel.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DropdownMenu/DropdownMenuLabel.vue",
       "description": "",
       "props": [
         {
@@ -8720,7 +8733,7 @@
       "methods": []
     },
     "DropdownMenuPortal": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DropdownMenu/DropdownMenuPortal.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DropdownMenu/DropdownMenuPortal.vue",
       "description": "",
       "props": [
         {
@@ -8757,7 +8770,7 @@
       "methods": []
     },
     "DropdownMenuRadioGroup": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DropdownMenu/DropdownMenuRadioGroup.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DropdownMenu/DropdownMenuRadioGroup.vue",
       "description": "",
       "props": [
         {
@@ -8793,7 +8806,7 @@
       "methods": []
     },
     "DropdownMenuRadioItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DropdownMenu/DropdownMenuRadioItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DropdownMenu/DropdownMenuRadioItem.vue",
       "description": "",
       "props": [
         {
@@ -8849,7 +8862,7 @@
       "methods": []
     },
     "DropdownMenuRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DropdownMenu/DropdownMenuRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DropdownMenu/DropdownMenuRoot.vue",
       "description": "",
       "props": [
         {
@@ -8905,7 +8918,7 @@
       "methods": []
     },
     "DropdownMenuSeparator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DropdownMenu/DropdownMenuSeparator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DropdownMenu/DropdownMenuSeparator.vue",
       "description": "",
       "props": [
         {
@@ -8928,7 +8941,7 @@
       "methods": []
     },
     "DropdownMenuSub": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DropdownMenu/DropdownMenuSub.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DropdownMenu/DropdownMenuSub.vue",
       "description": "",
       "props": [
         {
@@ -8963,7 +8976,7 @@
       "methods": []
     },
     "DropdownMenuSubContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DropdownMenu/DropdownMenuSubContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DropdownMenu/DropdownMenuSubContent.vue",
       "description": "",
       "props": [
         {
@@ -9169,7 +9182,7 @@
       "methods": []
     },
     "DropdownMenuSubTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DropdownMenu/DropdownMenuSubTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DropdownMenu/DropdownMenuSubTrigger.vue",
       "description": "",
       "props": [
         {
@@ -9213,7 +9226,7 @@
       "methods": []
     },
     "DropdownMenuTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/DropdownMenu/DropdownMenuTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/DropdownMenu/DropdownMenuTrigger.vue",
       "description": "",
       "props": [
         {
@@ -9243,7 +9256,7 @@
       "methods": []
     },
     "EditableArea": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Editable/EditableArea.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Editable/EditableArea.vue",
       "description": "",
       "props": [
         {
@@ -9266,7 +9279,7 @@
       "methods": []
     },
     "EditableCancelTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Editable/EditableCancelTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Editable/EditableCancelTrigger.vue",
       "description": "",
       "props": [
         {
@@ -9289,7 +9302,7 @@
       "methods": []
     },
     "EditableEditTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Editable/EditableEditTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Editable/EditableEditTrigger.vue",
       "description": "",
       "props": [
         {
@@ -9312,7 +9325,7 @@
       "methods": []
     },
     "EditableInput": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Editable/EditableInput.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Editable/EditableInput.vue",
       "description": "",
       "props": [
         {
@@ -9335,7 +9348,7 @@
       "methods": []
     },
     "EditablePreview": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Editable/EditablePreview.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Editable/EditablePreview.vue",
       "description": "",
       "props": [
         {
@@ -9358,7 +9371,7 @@
       "methods": []
     },
     "EditableRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Editable/EditableRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Editable/EditableRoot.vue",
       "description": "",
       "props": [
         {
@@ -9573,7 +9586,7 @@
       ]
     },
     "EditableSubmitTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Editable/EditableSubmitTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Editable/EditableSubmitTrigger.vue",
       "description": "",
       "props": [
         {
@@ -9596,7 +9609,7 @@
       "methods": []
     },
     "FieldControl": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Field/FieldControl.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Field/FieldControl.vue",
       "description": "",
       "props": [
         {
@@ -9646,7 +9659,7 @@
       "methods": []
     },
     "FieldDescription": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Field/FieldDescription.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Field/FieldDescription.vue",
       "description": "",
       "props": [
         {
@@ -9676,7 +9689,7 @@
       "methods": []
     },
     "FieldError": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Field/FieldError.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Field/FieldError.vue",
       "description": "",
       "props": [
         {
@@ -9726,7 +9739,7 @@
       "methods": []
     },
     "FieldLabel": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Field/FieldLabel.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Field/FieldLabel.vue",
       "description": "",
       "props": [
         {
@@ -9763,7 +9776,7 @@
       "methods": []
     },
     "FieldRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Field/FieldRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Field/FieldRoot.vue",
       "description": "",
       "props": [
         {
@@ -9860,7 +9873,7 @@
       "methods": []
     },
     "FieldValidity": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Field/FieldValidity.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Field/FieldValidity.vue",
       "description": "",
       "props": [],
       "emits": [],
@@ -9894,7 +9907,7 @@
       "methods": []
     },
     "FocusScope": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/FocusScope/FocusScope.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/FocusScope/FocusScope.vue",
       "description": "",
       "props": [
         {
@@ -9949,7 +9962,7 @@
       "methods": []
     },
     "FormRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Form/FormRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Form/FormRoot.vue",
       "description": "",
       "props": [
         {
@@ -10003,7 +10016,7 @@
       ]
     },
     "HoverCardArrow": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/HoverCard/HoverCardArrow.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/HoverCard/HoverCardArrow.vue",
       "description": "",
       "props": [
         {
@@ -10047,7 +10060,7 @@
       "methods": []
     },
     "HoverCardContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/HoverCard/HoverCardContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/HoverCard/HoverCardContent.vue",
       "description": "",
       "props": [
         {
@@ -10245,7 +10258,7 @@
       "methods": []
     },
     "HoverCardPortal": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/HoverCard/HoverCardPortal.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/HoverCard/HoverCardPortal.vue",
       "description": "",
       "props": [
         {
@@ -10282,7 +10295,7 @@
       "methods": []
     },
     "HoverCardRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/HoverCard/HoverCardRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/HoverCard/HoverCardRoot.vue",
       "description": "",
       "props": [
         {
@@ -10338,7 +10351,7 @@
       "methods": []
     },
     "HoverCardTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/HoverCard/HoverCardTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/HoverCard/HoverCardTrigger.vue",
       "description": "",
       "props": [
         {
@@ -10368,7 +10381,7 @@
       "methods": []
     },
     "Label": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Label/Label.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Label/Label.vue",
       "description": "",
       "props": [
         {
@@ -10398,7 +10411,7 @@
       "methods": []
     },
     "ListboxContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Listbox/ListboxContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Listbox/ListboxContent.vue",
       "description": "",
       "props": [
         {
@@ -10421,7 +10434,7 @@
       "methods": []
     },
     "ListboxFilter": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Listbox/ListboxFilter.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Listbox/ListboxFilter.vue",
       "description": "",
       "props": [
         {
@@ -10477,7 +10490,7 @@
       "methods": []
     },
     "ListboxGroup": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Listbox/ListboxGroup.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Listbox/ListboxGroup.vue",
       "description": "",
       "props": [
         {
@@ -10500,7 +10513,7 @@
       "methods": []
     },
     "ListboxGroupLabel": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Listbox/ListboxGroupLabel.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Listbox/ListboxGroupLabel.vue",
       "description": "",
       "props": [
         {
@@ -10530,7 +10543,7 @@
       "methods": []
     },
     "ListboxItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Listbox/ListboxItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Listbox/ListboxItem.vue",
       "description": "",
       "props": [
         {
@@ -10579,7 +10592,7 @@
       "methods": []
     },
     "ListboxItemIndicator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Listbox/ListboxItemIndicator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Listbox/ListboxItemIndicator.vue",
       "description": "",
       "props": [
         {
@@ -10609,7 +10622,7 @@
       "methods": []
     },
     "ListboxRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Listbox/ListboxRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Listbox/ListboxRoot.vue",
       "description": "",
       "props": [
         {
@@ -10762,7 +10775,7 @@
       "methods": []
     },
     "ListboxVirtualizer": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Listbox/ListboxVirtualizer.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Listbox/ListboxVirtualizer.vue",
       "description": "",
       "props": [
         {
@@ -10815,7 +10828,7 @@
       "methods": []
     },
     "MenubarArrow": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Menubar/MenubarArrow.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Menubar/MenubarArrow.vue",
       "description": "",
       "props": [
         {
@@ -10859,7 +10872,7 @@
       "methods": []
     },
     "MenubarCheckboxItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Menubar/MenubarCheckboxItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Menubar/MenubarCheckboxItem.vue",
       "description": "",
       "props": [
         {
@@ -10925,7 +10938,7 @@
       "methods": []
     },
     "MenubarContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Menubar/MenubarContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Menubar/MenubarContent.vue",
       "description": "",
       "props": [
         {
@@ -11140,7 +11153,7 @@
       "methods": []
     },
     "MenubarGroup": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Menubar/MenubarGroup.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Menubar/MenubarGroup.vue",
       "description": "",
       "props": [
         {
@@ -11163,7 +11176,7 @@
       "methods": []
     },
     "MenubarItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Menubar/MenubarItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Menubar/MenubarItem.vue",
       "description": "",
       "props": [
         {
@@ -11206,7 +11219,7 @@
       "methods": []
     },
     "MenubarItemIndicator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Menubar/MenubarItemIndicator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Menubar/MenubarItemIndicator.vue",
       "description": "",
       "props": [
         {
@@ -11236,7 +11249,7 @@
       "methods": []
     },
     "MenubarLabel": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Menubar/MenubarLabel.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Menubar/MenubarLabel.vue",
       "description": "",
       "props": [
         {
@@ -11259,7 +11272,7 @@
       "methods": []
     },
     "MenubarMenu": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Menubar/MenubarMenu.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Menubar/MenubarMenu.vue",
       "description": "",
       "props": [
         {
@@ -11275,7 +11288,7 @@
       "methods": []
     },
     "MenubarPortal": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Menubar/MenubarPortal.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Menubar/MenubarPortal.vue",
       "description": "",
       "props": [
         {
@@ -11312,7 +11325,7 @@
       "methods": []
     },
     "MenubarRadioGroup": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Menubar/MenubarRadioGroup.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Menubar/MenubarRadioGroup.vue",
       "description": "",
       "props": [
         {
@@ -11348,7 +11361,7 @@
       "methods": []
     },
     "MenubarRadioItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Menubar/MenubarRadioItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Menubar/MenubarRadioItem.vue",
       "description": "",
       "props": [
         {
@@ -11404,7 +11417,7 @@
       "methods": []
     },
     "MenubarRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Menubar/MenubarRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Menubar/MenubarRoot.vue",
       "description": "",
       "props": [
         {
@@ -11460,7 +11473,7 @@
       "methods": []
     },
     "MenubarSeparator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Menubar/MenubarSeparator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Menubar/MenubarSeparator.vue",
       "description": "",
       "props": [
         {
@@ -11483,7 +11496,7 @@
       "methods": []
     },
     "MenubarSub": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Menubar/MenubarSub.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Menubar/MenubarSub.vue",
       "description": "",
       "props": [
         {
@@ -11518,7 +11531,7 @@
       "methods": []
     },
     "MenubarSubContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Menubar/MenubarSubContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Menubar/MenubarSubContent.vue",
       "description": "",
       "props": [
         {
@@ -11724,7 +11737,7 @@
       "methods": []
     },
     "MenubarSubTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Menubar/MenubarSubTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Menubar/MenubarSubTrigger.vue",
       "description": "",
       "props": [
         {
@@ -11768,7 +11781,7 @@
       "methods": []
     },
     "MenubarTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Menubar/MenubarTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Menubar/MenubarTrigger.vue",
       "description": "",
       "props": [
         {
@@ -11798,7 +11811,7 @@
       "methods": []
     },
     "MonthPickerCell": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthPicker/MonthPickerCell.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthPicker/MonthPickerCell.vue",
       "description": "",
       "props": [
         {
@@ -11828,7 +11841,7 @@
       "methods": []
     },
     "MonthPickerCellTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthPicker/MonthPickerCellTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthPicker/MonthPickerCellTrigger.vue",
       "description": "",
       "props": [
         {
@@ -11884,7 +11897,7 @@
       "methods": []
     },
     "MonthPickerGrid": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthPicker/MonthPickerGrid.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthPicker/MonthPickerGrid.vue",
       "description": "",
       "props": [
         {
@@ -11907,7 +11920,7 @@
       "methods": []
     },
     "MonthPickerGridBody": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthPicker/MonthPickerGridBody.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthPicker/MonthPickerGridBody.vue",
       "description": "",
       "props": [
         {
@@ -11930,7 +11943,7 @@
       "methods": []
     },
     "MonthPickerGridRow": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthPicker/MonthPickerGridRow.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthPicker/MonthPickerGridRow.vue",
       "description": "",
       "props": [
         {
@@ -11953,7 +11966,7 @@
       "methods": []
     },
     "MonthPickerHeader": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthPicker/MonthPickerHeader.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthPicker/MonthPickerHeader.vue",
       "description": "",
       "props": [
         {
@@ -11976,7 +11989,7 @@
       "methods": []
     },
     "MonthPickerHeading": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthPicker/MonthPickerHeading.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthPicker/MonthPickerHeading.vue",
       "description": "",
       "props": [
         {
@@ -12005,7 +12018,7 @@
       "methods": []
     },
     "MonthPickerNext": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthPicker/MonthPickerNext.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthPicker/MonthPickerNext.vue",
       "description": "",
       "props": [
         {
@@ -12041,7 +12054,7 @@
       "methods": []
     },
     "MonthPickerPrev": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthPicker/MonthPickerPrev.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthPicker/MonthPickerPrev.vue",
       "description": "",
       "props": [
         {
@@ -12077,7 +12090,7 @@
       "methods": []
     },
     "MonthPickerRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthPicker/MonthPickerRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthPicker/MonthPickerRoot.vue",
       "description": "",
       "props": [
         {
@@ -12258,7 +12271,7 @@
       "methods": []
     },
     "MonthRangePickerCell": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthRangePicker/MonthRangePickerCell.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthRangePicker/MonthRangePickerCell.vue",
       "description": "",
       "props": [
         {
@@ -12288,7 +12301,7 @@
       "methods": []
     },
     "MonthRangePickerCellTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthRangePicker/MonthRangePickerCellTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthRangePicker/MonthRangePickerCellTrigger.vue",
       "description": "",
       "props": [
         {
@@ -12369,7 +12382,7 @@
       "methods": []
     },
     "MonthRangePickerGrid": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthRangePicker/MonthRangePickerGrid.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthRangePicker/MonthRangePickerGrid.vue",
       "description": "",
       "props": [
         {
@@ -12392,7 +12405,7 @@
       "methods": []
     },
     "MonthRangePickerGridBody": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthRangePicker/MonthRangePickerGridBody.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthRangePicker/MonthRangePickerGridBody.vue",
       "description": "",
       "props": [
         {
@@ -12415,7 +12428,7 @@
       "methods": []
     },
     "MonthRangePickerGridRow": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthRangePicker/MonthRangePickerGridRow.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthRangePicker/MonthRangePickerGridRow.vue",
       "description": "",
       "props": [
         {
@@ -12438,7 +12451,7 @@
       "methods": []
     },
     "MonthRangePickerHeader": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthRangePicker/MonthRangePickerHeader.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthRangePicker/MonthRangePickerHeader.vue",
       "description": "",
       "props": [
         {
@@ -12461,7 +12474,7 @@
       "methods": []
     },
     "MonthRangePickerHeading": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthRangePicker/MonthRangePickerHeading.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthRangePicker/MonthRangePickerHeading.vue",
       "description": "",
       "props": [
         {
@@ -12490,7 +12503,7 @@
       "methods": []
     },
     "MonthRangePickerNext": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthRangePicker/MonthRangePickerNext.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthRangePicker/MonthRangePickerNext.vue",
       "description": "",
       "props": [
         {
@@ -12526,7 +12539,7 @@
       "methods": []
     },
     "MonthRangePickerPrev": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthRangePicker/MonthRangePickerPrev.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthRangePicker/MonthRangePickerPrev.vue",
       "description": "",
       "props": [
         {
@@ -12562,7 +12575,7 @@
       "methods": []
     },
     "MonthRangePickerRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/MonthRangePicker/MonthRangePickerRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/MonthRangePicker/MonthRangePickerRoot.vue",
       "description": "",
       "props": [
         {
@@ -12762,7 +12775,7 @@
       "methods": []
     },
     "NavigationMenuContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/NavigationMenu/NavigationMenuContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/NavigationMenu/NavigationMenuContent.vue",
       "description": "",
       "props": [
         {
@@ -12820,7 +12833,7 @@
       "methods": []
     },
     "NavigationMenuIndicator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/NavigationMenu/NavigationMenuIndicator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/NavigationMenu/NavigationMenuIndicator.vue",
       "description": "",
       "props": [
         {
@@ -12850,7 +12863,7 @@
       "methods": []
     },
     "NavigationMenuItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/NavigationMenu/NavigationMenuItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/NavigationMenu/NavigationMenuItem.vue",
       "description": "",
       "props": [
         {
@@ -12880,7 +12893,7 @@
       "methods": []
     },
     "NavigationMenuLink": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/NavigationMenu/NavigationMenuLink.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/NavigationMenu/NavigationMenuLink.vue",
       "description": "",
       "props": [
         {
@@ -12916,7 +12929,7 @@
       "methods": []
     },
     "NavigationMenuList": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/NavigationMenu/NavigationMenuList.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/NavigationMenu/NavigationMenuList.vue",
       "description": "",
       "props": [
         {
@@ -12939,7 +12952,7 @@
       "methods": []
     },
     "NavigationMenuRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/NavigationMenu/NavigationMenuRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/NavigationMenu/NavigationMenuRoot.vue",
       "description": "",
       "props": [
         {
@@ -13044,7 +13057,7 @@
       "methods": []
     },
     "NavigationMenuSub": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/NavigationMenu/NavigationMenuSub.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/NavigationMenu/NavigationMenuSub.vue",
       "description": "",
       "props": [
         {
@@ -13100,7 +13113,7 @@
       "methods": []
     },
     "NavigationMenuTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/NavigationMenu/NavigationMenuTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/NavigationMenu/NavigationMenuTrigger.vue",
       "description": "",
       "props": [
         {
@@ -13130,7 +13143,7 @@
       "methods": []
     },
     "NavigationMenuViewport": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/NavigationMenu/NavigationMenuViewport.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/NavigationMenu/NavigationMenuViewport.vue",
       "description": "",
       "props": [
         {
@@ -13174,7 +13187,7 @@
       "methods": []
     },
     "NumberFieldDecrement": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/NumberField/NumberFieldDecrement.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/NumberField/NumberFieldDecrement.vue",
       "description": "",
       "props": [
         {
@@ -13204,7 +13217,7 @@
       "methods": []
     },
     "NumberFieldIncrement": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/NumberField/NumberFieldIncrement.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/NumberField/NumberFieldIncrement.vue",
       "description": "",
       "props": [
         {
@@ -13234,7 +13247,7 @@
       "methods": []
     },
     "NumberFieldInput": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/NumberField/NumberFieldInput.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/NumberField/NumberFieldInput.vue",
       "description": "",
       "props": [
         {
@@ -13257,7 +13270,7 @@
       "methods": []
     },
     "NumberFieldRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/NumberField/NumberFieldRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/NumberField/NumberFieldRoot.vue",
       "description": "",
       "props": [
         {
@@ -13286,7 +13299,7 @@
           "type": "number",
           "required": false,
           "default": null,
-          "description": ""
+          "description": "The value of the number field when initially rendered. Use when you do not need to control the state of the number field."
         },
         {
           "name": "disabled",
@@ -13363,7 +13376,7 @@
           "type": "number | null",
           "required": false,
           "default": null,
-          "description": ""
+          "description": "The controlled value of the number field. Can be bound as `v-model`."
         },
         {
           "name": "name",
@@ -13435,7 +13448,7 @@
       "methods": []
     },
     "PaginationEllipsis": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Pagination/PaginationEllipsis.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Pagination/PaginationEllipsis.vue",
       "description": "",
       "props": [
         {
@@ -13458,7 +13471,7 @@
       "methods": []
     },
     "PaginationFirst": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Pagination/PaginationFirst.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Pagination/PaginationFirst.vue",
       "description": "",
       "props": [
         {
@@ -13481,7 +13494,7 @@
       "methods": []
     },
     "PaginationLast": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Pagination/PaginationLast.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Pagination/PaginationLast.vue",
       "description": "",
       "props": [
         {
@@ -13504,7 +13517,7 @@
       "methods": []
     },
     "PaginationList": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Pagination/PaginationList.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Pagination/PaginationList.vue",
       "description": "",
       "props": [
         {
@@ -13533,7 +13546,7 @@
       "methods": []
     },
     "PaginationListItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Pagination/PaginationListItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Pagination/PaginationListItem.vue",
       "description": "",
       "props": [
         {
@@ -13563,7 +13576,7 @@
       "methods": []
     },
     "PaginationNext": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Pagination/PaginationNext.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Pagination/PaginationNext.vue",
       "description": "",
       "props": [
         {
@@ -13586,7 +13599,7 @@
       "methods": []
     },
     "PaginationPrev": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Pagination/PaginationPrev.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Pagination/PaginationPrev.vue",
       "description": "",
       "props": [
         {
@@ -13609,7 +13622,7 @@
       "methods": []
     },
     "PaginationRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Pagination/PaginationRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Pagination/PaginationRoot.vue",
       "description": "",
       "props": [
         {
@@ -13705,7 +13718,7 @@
       "methods": []
     },
     "PinInputInput": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/PinInput/PinInputInput.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/PinInput/PinInputInput.vue",
       "description": "",
       "props": [
         {
@@ -13742,7 +13755,7 @@
       "methods": []
     },
     "PinInputRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/PinInput/PinInputRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/PinInput/PinInputRoot.vue",
       "description": "",
       "props": [
         {
@@ -13866,7 +13879,7 @@
       "methods": []
     },
     "PopoverAnchor": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Popover/PopoverAnchor.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Popover/PopoverAnchor.vue",
       "description": "",
       "props": [
         {
@@ -13896,7 +13909,7 @@
       "methods": []
     },
     "PopoverArrow": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Popover/PopoverArrow.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Popover/PopoverArrow.vue",
       "description": "",
       "props": [
         {
@@ -13940,7 +13953,7 @@
       "methods": []
     },
     "PopoverClose": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Popover/PopoverClose.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Popover/PopoverClose.vue",
       "description": "",
       "props": [
         {
@@ -13963,7 +13976,7 @@
       "methods": []
     },
     "PopoverContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Popover/PopoverContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Popover/PopoverContent.vue",
       "description": "",
       "props": [
         {
@@ -14178,7 +14191,7 @@
       "methods": []
     },
     "PopoverPortal": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Popover/PopoverPortal.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Popover/PopoverPortal.vue",
       "description": "",
       "props": [
         {
@@ -14215,7 +14228,7 @@
       "methods": []
     },
     "PopoverRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Popover/PopoverRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Popover/PopoverRoot.vue",
       "description": "",
       "props": [
         {
@@ -14269,7 +14282,7 @@
       "methods": []
     },
     "PopoverTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Popover/PopoverTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Popover/PopoverTrigger.vue",
       "description": "",
       "props": [
         {
@@ -14292,7 +14305,7 @@
       "methods": []
     },
     "ProgressIndicator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Progress/ProgressIndicator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Progress/ProgressIndicator.vue",
       "description": "",
       "props": [
         {
@@ -14315,7 +14328,7 @@
       "methods": []
     },
     "ProgressRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Progress/ProgressRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Progress/ProgressRoot.vue",
       "description": "",
       "props": [
         {
@@ -14383,7 +14396,7 @@
       "methods": []
     },
     "RadioGroupIndicator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/RadioGroup/RadioGroupIndicator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/RadioGroup/RadioGroupIndicator.vue",
       "description": "",
       "props": [
         {
@@ -14413,7 +14426,7 @@
       "methods": []
     },
     "RadioGroupItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/RadioGroup/RadioGroupItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/RadioGroup/RadioGroupItem.vue",
       "description": "",
       "props": [
         {
@@ -14493,7 +14506,7 @@
       "methods": []
     },
     "RadioGroupRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/RadioGroup/RadioGroupRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/RadioGroup/RadioGroupRoot.vue",
       "description": "",
       "props": [
         {
@@ -14584,7 +14597,7 @@
       "methods": []
     },
     "RangeCalendarCell": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/RangeCalendar/RangeCalendarCell.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/RangeCalendar/RangeCalendarCell.vue",
       "description": "",
       "props": [
         {
@@ -14614,7 +14627,7 @@
       "methods": []
     },
     "RangeCalendarCellTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/RangeCalendar/RangeCalendarCellTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/RangeCalendar/RangeCalendarCellTrigger.vue",
       "description": "",
       "props": [
         {
@@ -14712,7 +14725,7 @@
       "methods": []
     },
     "RangeCalendarGrid": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/RangeCalendar/RangeCalendarGrid.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/RangeCalendar/RangeCalendarGrid.vue",
       "description": "",
       "props": [
         {
@@ -14735,7 +14748,7 @@
       "methods": []
     },
     "RangeCalendarGridBody": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/RangeCalendar/RangeCalendarGridBody.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/RangeCalendar/RangeCalendarGridBody.vue",
       "description": "",
       "props": [
         {
@@ -14758,7 +14771,7 @@
       "methods": []
     },
     "RangeCalendarGridHead": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/RangeCalendar/RangeCalendarGridHead.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/RangeCalendar/RangeCalendarGridHead.vue",
       "description": "",
       "props": [
         {
@@ -14781,7 +14794,7 @@
       "methods": []
     },
     "RangeCalendarGridRow": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/RangeCalendar/RangeCalendarGridRow.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/RangeCalendar/RangeCalendarGridRow.vue",
       "description": "",
       "props": [
         {
@@ -14804,7 +14817,7 @@
       "methods": []
     },
     "RangeCalendarHeadCell": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/RangeCalendar/RangeCalendarHeadCell.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/RangeCalendar/RangeCalendarHeadCell.vue",
       "description": "",
       "props": [
         {
@@ -14827,7 +14840,7 @@
       "methods": []
     },
     "RangeCalendarHeader": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/RangeCalendar/RangeCalendarHeader.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/RangeCalendar/RangeCalendarHeader.vue",
       "description": "",
       "props": [
         {
@@ -14850,7 +14863,7 @@
       "methods": []
     },
     "RangeCalendarHeading": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/RangeCalendar/RangeCalendarHeading.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/RangeCalendar/RangeCalendarHeading.vue",
       "description": "",
       "props": [
         {
@@ -14879,7 +14892,7 @@
       "methods": []
     },
     "RangeCalendarNext": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/RangeCalendar/RangeCalendarNext.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/RangeCalendar/RangeCalendarNext.vue",
       "description": "",
       "props": [
         {
@@ -14915,7 +14928,7 @@
       "methods": []
     },
     "RangeCalendarPrev": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/RangeCalendar/RangeCalendarPrev.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/RangeCalendar/RangeCalendarPrev.vue",
       "description": "",
       "props": [
         {
@@ -14951,7 +14964,7 @@
       "methods": []
     },
     "RangeCalendarRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/RangeCalendar/RangeCalendarRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/RangeCalendar/RangeCalendarRoot.vue",
       "description": "",
       "props": [
         {
@@ -15220,7 +15233,7 @@
       "methods": []
     },
     "RatingItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Rating/RatingItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Rating/RatingItem.vue",
       "description": "",
       "props": [
         {
@@ -15256,7 +15269,7 @@
       "methods": []
     },
     "RatingItemIndicator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Rating/RatingItemIndicator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Rating/RatingItemIndicator.vue",
       "description": "",
       "props": [
         {
@@ -15286,7 +15299,7 @@
       "methods": []
     },
     "RatingRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Rating/RatingRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Rating/RatingRoot.vue",
       "description": "",
       "props": [
         {
@@ -15410,7 +15423,7 @@
       "methods": []
     },
     "RovingFocusGroup": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/RovingFocus/RovingFocusGroup.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/RovingFocus/RovingFocusGroup.vue",
       "description": "",
       "props": [
         {
@@ -15486,13 +15499,13 @@
       "methods": [
         {
           "name": "getItems",
-          "type": "(includeDisabledItem?: boolean) => { ref: HTMLElement; value?: any; }[]",
+          "type": "(includeDisabledItem?: boolean | undefined) => { ref: HTMLElement; value?: any; }[]",
           "description": ""
         }
       ]
     },
     "RovingFocusItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/RovingFocus/RovingFocusItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/RovingFocus/RovingFocusItem.vue",
       "description": "",
       "props": [
         {
@@ -15543,7 +15556,7 @@
       "methods": []
     },
     "ScrollAreaCorner": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ScrollArea/ScrollAreaCorner.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ScrollArea/ScrollAreaCorner.vue",
       "description": "",
       "props": [
         {
@@ -15566,7 +15579,7 @@
       "methods": []
     },
     "ScrollAreaRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ScrollArea/ScrollAreaRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ScrollArea/ScrollAreaRoot.vue",
       "description": "",
       "props": [
         {
@@ -15621,7 +15634,7 @@
       ]
     },
     "ScrollAreaScrollbar": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ScrollArea/ScrollAreaScrollbar.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ScrollArea/ScrollAreaScrollbar.vue",
       "description": "",
       "props": [
         {
@@ -15658,7 +15671,7 @@
       "methods": []
     },
     "ScrollAreaScrollbarGlimpse": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ScrollArea/ScrollAreaScrollbarGlimpse.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ScrollArea/ScrollAreaScrollbarGlimpse.vue",
       "description": "",
       "props": [
         {
@@ -15674,7 +15687,7 @@
       "methods": []
     },
     "ScrollAreaThumb": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ScrollArea/ScrollAreaThumb.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ScrollArea/ScrollAreaThumb.vue",
       "description": "",
       "props": [
         {
@@ -15697,7 +15710,7 @@
       "methods": []
     },
     "ScrollAreaViewport": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ScrollArea/ScrollAreaViewport.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ScrollArea/ScrollAreaViewport.vue",
       "description": "",
       "props": [
         {
@@ -15727,7 +15740,7 @@
       "methods": []
     },
     "ScrollAreaVirtualizer": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ScrollArea/ScrollAreaVirtualizer.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ScrollArea/ScrollAreaVirtualizer.vue",
       "description": "",
       "props": [
         {
@@ -15780,7 +15793,7 @@
       "methods": []
     },
     "SelectArrow": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Select/SelectArrow.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Select/SelectArrow.vue",
       "description": "",
       "props": [
         {
@@ -15824,7 +15837,7 @@
       "methods": []
     },
     "SelectContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Select/SelectContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Select/SelectContent.vue",
       "description": "",
       "props": [
         {
@@ -16045,7 +16058,7 @@
       "methods": []
     },
     "SelectGroup": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Select/SelectGroup.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Select/SelectGroup.vue",
       "description": "",
       "props": [
         {
@@ -16068,7 +16081,7 @@
       "methods": []
     },
     "SelectIcon": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Select/SelectIcon.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Select/SelectIcon.vue",
       "description": "",
       "props": [
         {
@@ -16091,7 +16104,7 @@
       "methods": []
     },
     "SelectItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Select/SelectItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Select/SelectItem.vue",
       "description": "",
       "props": [
         {
@@ -16147,7 +16160,7 @@
       "methods": []
     },
     "SelectItemIndicator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Select/SelectItemIndicator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Select/SelectItemIndicator.vue",
       "description": "",
       "props": [
         {
@@ -16177,7 +16190,7 @@
       "methods": []
     },
     "SelectItemText": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Select/SelectItemText.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Select/SelectItemText.vue",
       "description": "",
       "props": [
         {
@@ -16200,7 +16213,7 @@
       "methods": []
     },
     "SelectLabel": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Select/SelectLabel.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Select/SelectLabel.vue",
       "description": "",
       "props": [
         {
@@ -16230,7 +16243,7 @@
       "methods": []
     },
     "SelectPortal": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Select/SelectPortal.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Select/SelectPortal.vue",
       "description": "",
       "props": [
         {
@@ -16267,7 +16280,7 @@
       "methods": []
     },
     "SelectRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Select/SelectRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Select/SelectRoot.vue",
       "description": "",
       "props": [
         {
@@ -16382,7 +16395,7 @@
       "methods": []
     },
     "SelectScrollDownButton": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Select/SelectScrollDownButton.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Select/SelectScrollDownButton.vue",
       "description": "",
       "props": [
         {
@@ -16405,7 +16418,7 @@
       "methods": []
     },
     "SelectScrollUpButton": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Select/SelectScrollUpButton.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Select/SelectScrollUpButton.vue",
       "description": "",
       "props": [
         {
@@ -16428,7 +16441,7 @@
       "methods": []
     },
     "SelectSeparator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Select/SelectSeparator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Select/SelectSeparator.vue",
       "description": "",
       "props": [
         {
@@ -16451,7 +16464,7 @@
       "methods": []
     },
     "SelectTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Select/SelectTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Select/SelectTrigger.vue",
       "description": "",
       "props": [
         {
@@ -16488,7 +16501,7 @@
       "methods": []
     },
     "SelectValue": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Select/SelectValue.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Select/SelectValue.vue",
       "description": "",
       "props": [
         {
@@ -16529,7 +16542,7 @@
       "methods": []
     },
     "SelectViewport": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Select/SelectViewport.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Select/SelectViewport.vue",
       "description": "",
       "props": [
         {
@@ -16559,7 +16572,7 @@
       "methods": []
     },
     "Separator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Separator/Separator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Separator/Separator.vue",
       "description": "",
       "props": [
         {
@@ -16596,7 +16609,7 @@
       "methods": []
     },
     "SliderRange": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Slider/SliderRange.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Slider/SliderRange.vue",
       "description": "",
       "props": [
         {
@@ -16619,7 +16632,7 @@
       "methods": []
     },
     "SliderRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Slider/SliderRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Slider/SliderRoot.vue",
       "description": "",
       "props": [
         {
@@ -16750,7 +16763,7 @@
       "methods": []
     },
     "SliderThumb": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Slider/SliderThumb.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Slider/SliderThumb.vue",
       "description": "",
       "props": [
         {
@@ -16773,7 +16786,7 @@
       "methods": []
     },
     "SliderTrack": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Slider/SliderTrack.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Slider/SliderTrack.vue",
       "description": "",
       "props": [
         {
@@ -16796,7 +16809,7 @@
       "methods": []
     },
     "SliderAreaArea": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/SliderArea/SliderAreaArea.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/SliderArea/SliderAreaArea.vue",
       "description": "",
       "props": [
         {
@@ -16819,7 +16832,7 @@
       "methods": []
     },
     "SliderAreaRegion": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/SliderArea/SliderAreaRegion.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/SliderArea/SliderAreaRegion.vue",
       "description": "",
       "props": [
         {
@@ -16842,7 +16855,7 @@
       "methods": []
     },
     "SliderAreaRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/SliderArea/SliderAreaRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/SliderArea/SliderAreaRoot.vue",
       "description": "",
       "props": [
         {
@@ -17001,7 +17014,7 @@
       "methods": []
     },
     "SliderAreaThumb": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/SliderArea/SliderAreaThumb.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/SliderArea/SliderAreaThumb.vue",
       "description": "",
       "props": [
         {
@@ -17024,7 +17037,7 @@
       "methods": []
     },
     "SplitterGroup": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Splitter/SplitterGroup.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Splitter/SplitterGroup.vue",
       "description": "",
       "props": [
         {
@@ -17094,7 +17107,7 @@
       "methods": []
     },
     "SplitterPanel": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Splitter/SplitterPanel.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Splitter/SplitterPanel.vue",
       "description": "",
       "props": [
         {
@@ -17236,7 +17249,7 @@
       ]
     },
     "SplitterResizeHandle": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Splitter/SplitterResizeHandle.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Splitter/SplitterResizeHandle.vue",
       "description": "",
       "props": [
         {
@@ -17300,7 +17313,7 @@
       "methods": []
     },
     "StepperDescription": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Stepper/StepperDescription.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Stepper/StepperDescription.vue",
       "description": "",
       "props": [
         {
@@ -17323,7 +17336,7 @@
       "methods": []
     },
     "StepperIndicator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Stepper/StepperIndicator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Stepper/StepperIndicator.vue",
       "description": "",
       "props": [
         {
@@ -17352,7 +17365,7 @@
       "methods": []
     },
     "StepperItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Stepper/StepperItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Stepper/StepperItem.vue",
       "description": "",
       "props": [
         {
@@ -17402,7 +17415,7 @@
       "methods": []
     },
     "StepperRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Stepper/StepperRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Stepper/StepperRoot.vue",
       "description": "",
       "props": [
         {
@@ -17555,7 +17568,7 @@
       ]
     },
     "StepperSeparator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Stepper/StepperSeparator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Stepper/StepperSeparator.vue",
       "description": "",
       "props": [
         {
@@ -17592,7 +17605,7 @@
       "methods": []
     },
     "StepperTitle": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Stepper/StepperTitle.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Stepper/StepperTitle.vue",
       "description": "",
       "props": [
         {
@@ -17615,7 +17628,7 @@
       "methods": []
     },
     "StepperTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Stepper/StepperTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Stepper/StepperTrigger.vue",
       "description": "",
       "props": [
         {
@@ -17638,7 +17651,7 @@
       "methods": []
     },
     "SwitchRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Switch/SwitchRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Switch/SwitchRoot.vue",
       "description": "",
       "props": [
         {
@@ -17741,7 +17754,7 @@
       "methods": []
     },
     "SwitchThumb": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Switch/SwitchThumb.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Switch/SwitchThumb.vue",
       "description": "",
       "props": [
         {
@@ -17764,7 +17777,7 @@
       "methods": []
     },
     "TabsContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Tabs/TabsContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Tabs/TabsContent.vue",
       "description": "",
       "props": [
         {
@@ -17801,7 +17814,7 @@
       "methods": []
     },
     "TabsIndicator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Tabs/TabsIndicator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Tabs/TabsIndicator.vue",
       "description": "",
       "props": [
         {
@@ -17830,7 +17843,7 @@
       ]
     },
     "TabsList": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Tabs/TabsList.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Tabs/TabsList.vue",
       "description": "",
       "props": [
         {
@@ -17860,7 +17873,7 @@
       "methods": []
     },
     "TabsRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Tabs/TabsRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Tabs/TabsRoot.vue",
       "description": "",
       "props": [
         {
@@ -17937,7 +17950,7 @@
       "methods": []
     },
     "TabsTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Tabs/TabsTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Tabs/TabsTrigger.vue",
       "description": "",
       "props": [
         {
@@ -17974,7 +17987,7 @@
       "methods": []
     },
     "TagGroupItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/TagGroup/TagGroupItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/TagGroup/TagGroupItem.vue",
       "description": "",
       "props": [
         {
@@ -18029,7 +18042,7 @@
       "methods": []
     },
     "TagGroupItemDelete": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/TagGroup/TagGroupItemDelete.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/TagGroup/TagGroupItemDelete.vue",
       "description": "",
       "props": [
         {
@@ -18059,7 +18072,7 @@
       "methods": []
     },
     "TagGroupItemText": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/TagGroup/TagGroupItemText.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/TagGroup/TagGroupItemText.vue",
       "description": "",
       "props": [
         {
@@ -18082,7 +18095,7 @@
       "methods": []
     },
     "TagGroupRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/TagGroup/TagGroupRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/TagGroup/TagGroupRoot.vue",
       "description": "",
       "props": [
         {
@@ -18185,7 +18198,7 @@
       "methods": []
     },
     "TagsInputClear": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/TagsInput/TagsInputClear.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/TagsInput/TagsInputClear.vue",
       "description": "",
       "props": [
         {
@@ -18208,7 +18221,7 @@
       "methods": []
     },
     "TagsInputInput": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/TagsInput/TagsInputInput.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/TagsInput/TagsInputInput.vue",
       "description": "",
       "props": [
         {
@@ -18252,7 +18265,7 @@
       "methods": []
     },
     "TagsInputItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/TagsInput/TagsInputItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/TagsInput/TagsInputItem.vue",
       "description": "",
       "props": [
         {
@@ -18296,7 +18309,7 @@
       "methods": []
     },
     "TagsInputItemDelete": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/TagsInput/TagsInputItemDelete.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/TagsInput/TagsInputItemDelete.vue",
       "description": "",
       "props": [
         {
@@ -18319,7 +18332,7 @@
       "methods": []
     },
     "TagsInputItemText": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/TagsInput/TagsInputItemText.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/TagsInput/TagsInputItemText.vue",
       "description": "",
       "props": [
         {
@@ -18342,7 +18355,7 @@
       "methods": []
     },
     "TagsInputRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/TagsInput/TagsInputRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/TagsInput/TagsInputRoot.vue",
       "description": "",
       "props": [
         {
@@ -18497,7 +18510,7 @@
       "methods": []
     },
     "TimeFieldInput": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/TimeField/TimeFieldInput.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/TimeField/TimeFieldInput.vue",
       "description": "",
       "props": [
         {
@@ -18527,7 +18540,7 @@
       "methods": []
     },
     "TimeFieldRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/TimeField/TimeFieldRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/TimeField/TimeFieldRoot.vue",
       "description": "",
       "props": [
         {
@@ -18709,7 +18722,7 @@
       ]
     },
     "TimeRangeFieldInput": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/TimeRangeField/TimeRangeFieldInput.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/TimeRangeField/TimeRangeFieldInput.vue",
       "description": "",
       "props": [
         {
@@ -18746,7 +18759,7 @@
       "methods": []
     },
     "TimeRangeFieldRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/TimeRangeField/TimeRangeFieldRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/TimeRangeField/TimeRangeFieldRoot.vue",
       "description": "",
       "props": [
         {
@@ -18935,7 +18948,7 @@
       ]
     },
     "ToastAction": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Toast/ToastAction.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Toast/ToastAction.vue",
       "description": "",
       "props": [
         {
@@ -18972,7 +18985,7 @@
       "methods": []
     },
     "ToastArrow": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Toast/ToastArrow.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Toast/ToastArrow.vue",
       "description": "",
       "props": [
         {
@@ -19009,7 +19022,7 @@
       "methods": []
     },
     "ToastClose": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Toast/ToastClose.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Toast/ToastClose.vue",
       "description": "",
       "props": [
         {
@@ -19032,7 +19045,7 @@
       "methods": []
     },
     "ToastDescription": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Toast/ToastDescription.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Toast/ToastDescription.vue",
       "description": "",
       "props": [
         {
@@ -19055,7 +19068,7 @@
       "methods": []
     },
     "ToastPortal": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Toast/ToastPortal.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Toast/ToastPortal.vue",
       "description": "",
       "props": [
         {
@@ -19092,7 +19105,7 @@
       "methods": []
     },
     "ToastPositioner": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Toast/ToastPositioner.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Toast/ToastPositioner.vue",
       "description": "",
       "props": [
         {
@@ -19262,7 +19275,7 @@
       "methods": []
     },
     "ToastProvider": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Toast/ToastProvider.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Toast/ToastProvider.vue",
       "description": "",
       "props": [
         {
@@ -19297,8 +19310,8 @@
           "name": "label",
           "type": "string",
           "required": false,
-          "default": "\"Notification\"",
-          "description": "An author-localized label for each toast. Used to help screen reader users\nassociate the interruption with a toast."
+          "default": "'Notification'",
+          "description": "An author-localized label for each toast. Used to help screen reader users\nassociate the interruption with a toast.\nDefaults to the `toastLabel` message of `ConfigProvider`."
         },
         {
           "name": "limit",
@@ -19334,7 +19347,7 @@
       "methods": []
     },
     "ToastRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Toast/ToastRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Toast/ToastRoot.vue",
       "description": "",
       "props": [
         {
@@ -19456,7 +19469,7 @@
       "methods": []
     },
     "ToastTitle": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Toast/ToastTitle.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Toast/ToastTitle.vue",
       "description": "",
       "props": [
         {
@@ -19479,7 +19492,7 @@
       "methods": []
     },
     "ToastViewport": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Toast/ToastViewport.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Toast/ToastViewport.vue",
       "description": "",
       "props": [
         {
@@ -19501,14 +19514,14 @@
           "type": "string[]",
           "required": false,
           "default": "[\"F8\"]",
-          "description": "The keys to use as the keyboard shortcut that will move focus to the toast viewport."
+          "description": "The keys to use as the keyboard shortcut that will move focus to the toast viewport.\nEvery entry must be pressed together: a modifier (`altKey`, `ctrlKey`, `metaKey`,\n`shiftKey`), a key code (`KeyT`) or a key name (`t`)."
         },
         {
           "name": "label",
           "type": "string | ((hotkey: string) => string)",
           "required": false,
-          "default": "\"Notifications ({hotkey})\"",
-          "description": "An author-localized label for the toast viewport to provide context for screen reader users\nwhen navigating page landmarks. The available `{hotkey}` placeholder will be replaced for you.\nAlternatively, you can pass in a custom function to generate the label."
+          "default": "'Notifications ({hotkey})'",
+          "description": "An author-localized label for the toast viewport to provide context for screen reader users\nwhen navigating page landmarks. The available `{hotkey}` placeholder will be replaced for you.\nAlternatively, you can pass in a custom function to generate the label.\nDefaults to the `toastViewportLabel` message of `ConfigProvider`."
         }
       ],
       "emits": [],
@@ -19516,7 +19529,7 @@
       "methods": []
     },
     "Toggle": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Toggle/Toggle.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Toggle/Toggle.vue",
       "description": "",
       "props": [
         {
@@ -19601,7 +19614,7 @@
       "methods": []
     },
     "ToggleGroupItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ToggleGroup/ToggleGroupItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ToggleGroup/ToggleGroupItem.vue",
       "description": "",
       "props": [
         {
@@ -19659,7 +19672,7 @@
       "methods": []
     },
     "ToggleGroupRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/ToggleGroup/ToggleGroupRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/ToggleGroup/ToggleGroupRoot.vue",
       "description": "",
       "props": [
         {
@@ -19764,7 +19777,7 @@
       "methods": []
     },
     "ToolbarButton": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Toolbar/ToolbarButton.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Toolbar/ToolbarButton.vue",
       "description": "",
       "props": [
         {
@@ -19794,7 +19807,7 @@
       "methods": []
     },
     "ToolbarLink": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Toolbar/ToolbarLink.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Toolbar/ToolbarLink.vue",
       "description": "",
       "props": [
         {
@@ -19817,7 +19830,7 @@
       "methods": []
     },
     "ToolbarRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Toolbar/ToolbarRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Toolbar/ToolbarRoot.vue",
       "description": "",
       "props": [
         {
@@ -19861,7 +19874,7 @@
       "methods": []
     },
     "ToolbarSeparator": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Toolbar/ToolbarSeparator.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Toolbar/ToolbarSeparator.vue",
       "description": "",
       "props": [
         {
@@ -19884,7 +19897,7 @@
       "methods": []
     },
     "ToolbarToggleGroup": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Toolbar/ToolbarToggleGroup.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Toolbar/ToolbarToggleGroup.vue",
       "description": "",
       "props": [
         {
@@ -19983,7 +19996,7 @@
       "methods": []
     },
     "ToolbarToggleItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Toolbar/ToolbarToggleItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Toolbar/ToolbarToggleItem.vue",
       "description": "",
       "props": [
         {
@@ -20020,7 +20033,7 @@
       "methods": []
     },
     "TooltipArrow": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Tooltip/TooltipArrow.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Tooltip/TooltipArrow.vue",
       "description": "",
       "props": [
         {
@@ -20057,7 +20070,7 @@
       "methods": []
     },
     "TooltipContent": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Tooltip/TooltipContent.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Tooltip/TooltipContent.vue",
       "description": "",
       "props": [
         {
@@ -20196,7 +20209,7 @@
       "methods": []
     },
     "TooltipPortal": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Tooltip/TooltipPortal.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Tooltip/TooltipPortal.vue",
       "description": "",
       "props": [
         {
@@ -20233,7 +20246,7 @@
       "methods": []
     },
     "TooltipProvider": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Tooltip/TooltipProvider.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Tooltip/TooltipProvider.vue",
       "description": "",
       "props": [
         {
@@ -20291,7 +20304,7 @@
       "methods": []
     },
     "TooltipRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Tooltip/TooltipRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Tooltip/TooltipRoot.vue",
       "description": "",
       "props": [
         {
@@ -20361,7 +20374,7 @@
       "methods": []
     },
     "TooltipTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Tooltip/TooltipTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Tooltip/TooltipTrigger.vue",
       "description": "",
       "props": [
         {
@@ -20391,7 +20404,7 @@
       "methods": []
     },
     "TreeItem": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Tree/TreeItem.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Tree/TreeItem.vue",
       "description": "",
       "props": [
         {
@@ -20446,38 +20459,38 @@
         {
           "name": "isExpanded",
           "type": "boolean",
-          "description": ""
+          "description": "Whether the item is currently expanded"
         },
         {
           "name": "isSelected",
           "type": "boolean",
-          "description": ""
+          "description": "Whether the item is currently selected"
         },
         {
           "name": "isIndeterminate",
           "type": "boolean",
-          "description": ""
+          "description": "Whether the item is partially selected. With `bubbleSelect`: some, but not all, of its descendants are selected. With `propagateSelect`: the item is selected but not all of its descendants are. `undefined` when neither applies."
         },
         {
           "name": "isDisabled",
           "type": "boolean",
-          "description": ""
+          "description": "Whether the item is disabled, either by its own `disabled` prop or by the root"
         },
         {
           "name": "handleToggle",
           "type": "(): void",
-          "description": ""
+          "description": "Toggle the expanded state of the item"
         },
         {
           "name": "handleSelect",
           "type": "(): void",
-          "description": ""
+          "description": "Select the item, following the root's `selectionBehavior`"
         }
       ],
       "methods": []
     },
     "TreeRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Tree/TreeRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Tree/TreeRoot.vue",
       "description": "",
       "props": [
         {
@@ -20625,7 +20638,7 @@
       "methods": []
     },
     "TreeVirtualizer": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Tree/TreeVirtualizer.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Tree/TreeVirtualizer.vue",
       "description": "",
       "props": [
         {
@@ -20671,7 +20684,7 @@
       "methods": []
     },
     "Viewport": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/Viewport/Viewport.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/Viewport/Viewport.vue",
       "description": "",
       "props": [
         {
@@ -20701,7 +20714,7 @@
       "methods": []
     },
     "VisuallyHidden": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/VisuallyHidden/VisuallyHidden.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/VisuallyHidden/VisuallyHidden.vue",
       "description": "",
       "props": [
         {
@@ -20731,7 +20744,7 @@
       "methods": []
     },
     "YearPickerCell": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearPicker/YearPickerCell.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearPicker/YearPickerCell.vue",
       "description": "",
       "props": [
         {
@@ -20761,7 +20774,7 @@
       "methods": []
     },
     "YearPickerCellTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearPicker/YearPickerCellTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearPicker/YearPickerCellTrigger.vue",
       "description": "",
       "props": [
         {
@@ -20817,7 +20830,7 @@
       "methods": []
     },
     "YearPickerGrid": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearPicker/YearPickerGrid.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearPicker/YearPickerGrid.vue",
       "description": "",
       "props": [
         {
@@ -20840,7 +20853,7 @@
       "methods": []
     },
     "YearPickerGridBody": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearPicker/YearPickerGridBody.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearPicker/YearPickerGridBody.vue",
       "description": "",
       "props": [
         {
@@ -20863,7 +20876,7 @@
       "methods": []
     },
     "YearPickerGridRow": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearPicker/YearPickerGridRow.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearPicker/YearPickerGridRow.vue",
       "description": "",
       "props": [
         {
@@ -20886,7 +20899,7 @@
       "methods": []
     },
     "YearPickerHeader": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearPicker/YearPickerHeader.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearPicker/YearPickerHeader.vue",
       "description": "",
       "props": [
         {
@@ -20909,7 +20922,7 @@
       "methods": []
     },
     "YearPickerHeading": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearPicker/YearPickerHeading.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearPicker/YearPickerHeading.vue",
       "description": "",
       "props": [
         {
@@ -20938,7 +20951,7 @@
       "methods": []
     },
     "YearPickerNext": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearPicker/YearPickerNext.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearPicker/YearPickerNext.vue",
       "description": "",
       "props": [
         {
@@ -20974,7 +20987,7 @@
       "methods": []
     },
     "YearPickerPrev": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearPicker/YearPickerPrev.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearPicker/YearPickerPrev.vue",
       "description": "",
       "props": [
         {
@@ -21010,7 +21023,7 @@
       "methods": []
     },
     "YearPickerRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearPicker/YearPickerRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearPicker/YearPickerRoot.vue",
       "description": "",
       "props": [
         {
@@ -21198,7 +21211,7 @@
       "methods": []
     },
     "YearRangePickerCell": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearRangePicker/YearRangePickerCell.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearRangePicker/YearRangePickerCell.vue",
       "description": "",
       "props": [
         {
@@ -21228,7 +21241,7 @@
       "methods": []
     },
     "YearRangePickerCellTrigger": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearRangePicker/YearRangePickerCellTrigger.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearRangePicker/YearRangePickerCellTrigger.vue",
       "description": "",
       "props": [
         {
@@ -21309,7 +21322,7 @@
       "methods": []
     },
     "YearRangePickerGrid": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearRangePicker/YearRangePickerGrid.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearRangePicker/YearRangePickerGrid.vue",
       "description": "",
       "props": [
         {
@@ -21332,7 +21345,7 @@
       "methods": []
     },
     "YearRangePickerGridBody": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearRangePicker/YearRangePickerGridBody.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearRangePicker/YearRangePickerGridBody.vue",
       "description": "",
       "props": [
         {
@@ -21355,7 +21368,7 @@
       "methods": []
     },
     "YearRangePickerGridRow": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearRangePicker/YearRangePickerGridRow.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearRangePicker/YearRangePickerGridRow.vue",
       "description": "",
       "props": [
         {
@@ -21378,7 +21391,7 @@
       "methods": []
     },
     "YearRangePickerHeader": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearRangePicker/YearRangePickerHeader.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearRangePicker/YearRangePickerHeader.vue",
       "description": "",
       "props": [
         {
@@ -21401,7 +21414,7 @@
       "methods": []
     },
     "YearRangePickerHeading": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearRangePicker/YearRangePickerHeading.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearRangePicker/YearRangePickerHeading.vue",
       "description": "",
       "props": [
         {
@@ -21430,7 +21443,7 @@
       "methods": []
     },
     "YearRangePickerNext": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearRangePicker/YearRangePickerNext.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearRangePicker/YearRangePickerNext.vue",
       "description": "",
       "props": [
         {
@@ -21466,7 +21479,7 @@
       "methods": []
     },
     "YearRangePickerPrev": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearRangePicker/YearRangePickerPrev.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearRangePicker/YearRangePickerPrev.vue",
       "description": "",
       "props": [
         {
@@ -21502,7 +21515,7 @@
       "methods": []
     },
     "YearRangePickerRoot": {
-      "source": "https://github.com/vinicunca/akar/blob/v2.2.0/packages/core/src/YearRangePicker/YearRangePickerRoot.vue",
+      "source": "https://github.com/vinicunca/akar/blob/v2.3.0/packages/core/src/YearRangePicker/YearRangePickerRoot.vue",
       "description": "",
       "props": [
         {

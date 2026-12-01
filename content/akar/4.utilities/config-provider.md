@@ -4,7 +4,7 @@ description: Wraps your app to provide global configurations.
 ---
 ::akar-highlights
 ---
-features: ["Enables all primitives to inherit global reading direction.","Enables changing the behavior of scroll body when setting body lock.","Much more controls to prevent layout shifts."]
+features: ["Enables all primitives to inherit global reading direction.","Translates the text that primitives give to assistive technology.","Enables changing the behavior of scroll body when setting body lock.","Much more controls to prevent layout shifts."]
 ---
 ::
 
@@ -49,6 +49,72 @@ import { ConfigProvider } from 'akar';
   <ConfigProvider
     dir="rtl"
     :scroll-body="false"
+  >
+    <slot />
+  </ConfigProvider>
+</template>
+```
+
+## Translations
+
+Some primitives give text to assistive technology that no prop or slot sets: the name of a calendar, the label of a pagination button, a toast announcement, the name of a date segment. This text is English by default. Pass `translations` to replace it, by key.
+
+```vue
+<script setup lang="ts">
+import { ConfigProvider } from 'akar';
+</script>
+
+<template>
+  <ConfigProvider
+    locale="de"
+    :translations="{
+      calendarLabel: 'Datum',
+      calendarPrev: 'Vorherige Seite',
+      calendarNext: 'Nächste Seite',
+      paginationPage: 'Seite {page}',
+      sliderValue: ({ index, total }) => `Wert ${index} von ${total}`,
+    }"
+  >
+    <slot />
+  </ConfigProvider>
+</template>
+```
+
+- A message is a string. Some messages are given values, such as `{page}` in `paginationPage`. Use a `{name}` placeholder for each value, or a function that takes the values and returns the string.
+- A key you leave out keeps the text of the nearest `ConfigProvider` above, then the built-in English. You can nest providers to change only part of the app.
+- A label you pass to a part itself still wins: an `aria-label`, or a prop such as `calendarLabel` or the `label` of `ToastViewport`.
+
+`defaultTranslations` holds every key with its built-in English text. The types are `Translations` (every key and its message), `TranslationKey` and `TranslationParams` (the values of each message that has any).
+
+```ts
+import type { Translations } from 'akar';
+
+const de: Partial<Translations> = {
+  numberFieldIncrement: 'Erhöhen',
+  numberFieldDecrement: 'Verringern',
+};
+```
+
+### Date segment names
+
+Date and time fields name each segment for screen readers (`dateFieldDay`, `dateFieldMonth`, …). `createDateSegmentTranslations(locale)` builds these names from [`Intl.DisplayNames`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DisplayNames). If the runtime has no names for that language, it returns an empty object, and the built-in English stays.
+
+```vue
+<script setup lang="ts">
+import { ConfigProvider, createDateSegmentTranslations } from 'akar';
+import { computed, ref } from 'vue';
+
+const locale = ref('de');
+const translations = computed(() => ({
+  ...createDateSegmentTranslations(locale.value),
+  calendarLabel: 'Datum',
+}));
+</script>
+
+<template>
+  <ConfigProvider
+    :locale="locale"
+    :translations="translations"
   >
     <slot />
   </ConfigProvider>

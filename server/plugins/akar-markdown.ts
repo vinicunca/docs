@@ -1,5 +1,6 @@
-import { readFile } from 'node:fs/promises';
+import { readdir, readFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import process from 'node:process';
 import meta from '../../app/data/akar-meta.json';
 
 interface AkarMetaEntry {
@@ -13,19 +14,23 @@ interface AkarMetaEntry {
 
 const components = (meta as { components: Record<string, AkarMetaEntry> }).components;
 
-let demoSources: Record<string, { vue?: string; css?: string }> | null = null;
+const DEMO_DIR = join(process.cwd(), 'app/components/content/akar/demo');
 
-async function loadDemoSources() {
-  if (demoSources) {
-    return demoSources;
+/**
+ * Reads a demo's source from the files `:akar-preview` renders, so the raw
+ * Markdown always matches the page. Runs at prerender, from the project root.
+ */
+async function loadDemoSource(name: string) {
+  const dir = join(DEMO_DIR, name);
+  const files = await readdir(dir).catch(() => [] as Array<string>);
+  const vueFile = files.find((file) => /^AkarDemo.*\.vue$/.test(file));
+  if (!vueFile) {
+    return undefined;
   }
-  try {
-    const raw = await readFile(join(process.cwd(), 'app/data/akar-demo-sources.json'), 'utf8');
-    demoSources = JSON.parse(raw);
-  } catch {
-    demoSources = {};
-  }
-  return demoSources;
+  const css = files.includes('styles.css')
+    ? await readFile(join(dir, 'styles.css'), 'utf8')
+    : undefined;
+  return { vueFile, vue: await readFile(join(dir, vueFile), 'utf8'), css };
 }
 
 function attr<T = any>(node: Array<any>, key: string): T | undefined {
@@ -49,7 +54,11 @@ function escapeCell(value: string) {
 
 function mdTable(headers: Array<string>, rows: Array<Array<string>>) {
   const line = (cells: Array<string>) => `| ${cells.map(escapeCell).join(' | ')} |`;
-  return [line(headers), line(headers.map(() => '---')), ...rows.map(line)].join('\n');
+  return [
+    line(headers),
+    line(headers.map(() => '---')),
+    ...rows.map(line),
+  ].join('\n');
 }
 
 function payload(type: string) {
@@ -66,11 +75,20 @@ function apiMarkdown(name: string) {
 
   if (entry.props.length) {
     blocks.push(`**Props**\n\n${mdTable(
-      ['Prop', 'Default', 'Type', 'Description'],
+      [
+        'Prop',
+        'Default',
+        'Type',
+        'Description',
+      ],
       entry.props.map((prop) => [
         `\`${prop.name}${prop.required ? '*' : ''}\``,
-        prop.default ? `\`${prop.default}\`` : '',
-        prop.type ? `\`${prop.type}\`` : '',
+        prop.default
+          ? `\`${prop.default}\``
+          : '',
+        prop.type
+          ? `\`${prop.type}\``
+          : '',
         prop.description || '',
       ]),
     )}`);
@@ -81,7 +99,9 @@ function apiMarkdown(name: string) {
       ['Event', 'Payload', 'Description'],
       entry.emits.map((emit) => [
         `\`${emit.name}\``,
-        payload(emit.type) ? `\`${payload(emit.type)}\`` : '',
+        payload(emit.type)
+          ? `\`${payload(emit.type)}\``
+          : '',
         emit.description || '',
       ]),
     )}`);
@@ -92,7 +112,9 @@ function apiMarkdown(name: string) {
       ['Slot', 'Payload', 'Description'],
       entry.slots.map((slot) => [
         `\`${slot.name}\``,
-        slot.type ? `\`${slot.type}\`` : '',
+        slot.type
+          ? `\`${slot.type}\``
+          : '',
         slot.description || '',
       ]),
     )}`);
@@ -103,7 +125,9 @@ function apiMarkdown(name: string) {
       ['Method', 'Type', 'Description'],
       entry.methods.map((method) => [
         `\`${method.name}\``,
-        method.type ? `\`${method.type}\`` : '',
+        method.type
+          ? `\`${method.type}\``
+          : '',
         method.description || '',
       ]),
     )}`);
@@ -125,7 +149,9 @@ function dataAttributesMarkdown(data: Array<{ attribute: string; values: string 
     ['Data attribute', 'Value'],
     data.map((item) => [
       `\`${item.attribute}\``,
-      Array.isArray(item.values) ? item.values.map((value) => `"${value}"`).join(' \\| ') : item.values,
+      Array.isArray(item.values)
+        ? item.values.map((value) => `"${value}"`).join(' \\| ')
+        : item.values,
     ]),
   );
 }
@@ -133,7 +159,10 @@ function dataAttributesMarkdown(data: Array<{ attribute: string; values: string 
 function keyboardMarkdown(data: Array<{ keys: Array<string>; description: string }> = []) {
   return mdTable(
     ['Key', 'Description'],
-    data.map((item) => [item.keys.map((key) => `<kbd>${key}</kbd>`).join(' / '), item.description]),
+    data.map((item) => [
+      item.keys.map((key) => `<kbd>${key}</kbd>`).join(' / '),
+      item.description,
+    ]),
   );
 }
 
@@ -155,7 +184,9 @@ export default defineNitroPlugin((nitroApp) => {
 
     visitAndReplace(doc, 'akar-api', (node) => {
       const name = attr<string>(node, 'name');
-      replaceNodeWithMarkdown(node, name ? apiMarkdown(name) : '_Missing `name` on akar-api._');
+      replaceNodeWithMarkdown(node, name
+        ? apiMarkdown(name)
+        : '_Missing `name` on akar-api._');
     });
 
     visitAndReplace(doc, 'akar-highlights', (node) => {
@@ -174,19 +205,28 @@ export default defineNitroPlugin((nitroApp) => {
       replaceNodeWithMarkdown(node, cssVariablesMarkdown(attr(node, 'data') || []));
     });
 
-    const demos = await loadDemoSources();
+    const previews: Array<Array<any>> = [];
     visitAndReplace(doc, 'akar-preview', (node) => {
+      previews.push(node);
+    });
+    await Promise.all(previews.map(async (node) => {
       const name = attr<string>(node, 'name');
-      const demo = name ? demos[name] : undefined;
-      if (!demo?.vue) {
-        replaceNodeWithMarkdown(node, name ? `_No demo source for \`${name}\`._` : '_Missing `name` on akar-preview._');
+      if (!name) {
+        replaceNodeWithMarkdown(node, '_Missing `name` on akar-preview._');
         return;
       }
-      const blocks = [fencedBlock(demo.vue, 'vue', 'index.vue')];
+      const demo = await loadDemoSource(name);
+      if (!demo) {
+        replaceNodeWithMarkdown(node, `_No demo source for \`${name}\`._`);
+        return;
+      }
+      const blocks = [
+        fencedBlock(demo.vue, 'vue', demo.vueFile),
+      ];
       if (demo.css) {
         blocks.push(fencedBlock(demo.css, 'css', 'styles.css'));
       }
       replaceNodeWithMarkdown(node, blocks.join('\n\n'));
-    });
+    }));
   });
 });

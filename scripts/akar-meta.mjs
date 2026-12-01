@@ -5,9 +5,13 @@
  * `docs/scripts/autogen.ts`).
  *
  * Usage:
- *   git -C <akar-repo> archive v2.0.20 | tar -x -C <dir>
- *   pnpm -C <dir> install            # the checker needs Akar's own types
- *   node scripts/akar-meta.mjs <dir> --commit $(git -C <akar-repo> rev-parse v2.0.20^{commit})
+ *   pnpm akar:meta
+ *     Builds from the tag of the installed `akar` version, read from the Akar
+ *     repo at `$AKAR_SOURCE` (default `../akar`): extracts the tag into a temp
+ *     folder with `git archive` and installs it (the checker needs Akar's own
+ *     types). Only the tag is read, so uncommitted work in the repo is ignored.
+ *   node scripts/akar-meta.mjs <akar-checkout> [--commit <sha>]
+ *     Builds from a checkout that is already installed (the release workflow).
  *
  * Props, slots and exposed methods come from vue-component-meta. Event
  * descriptions do not (it reads no JSDoc from emits types), so they are read
@@ -15,8 +19,10 @@
  * type, following type references, intersections and imports.
  */
 import { execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { dirname, join, relative, resolve } from 'node:path';
+import process from 'node:process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parse as babelParse } from '@babel/parser';
 import { glob } from 'tinyglobby';
@@ -30,10 +36,14 @@ const moduleCache = new Map();
 
 const args = process.argv.slice(2);
 const commitFlag = args.indexOf('--commit');
-const commitArg = commitFlag === -1 ? undefined : args.splice(commitFlag, 2)[1];
-const root = args[0] ? resolve(args[0]) : undefined;
+let commitArg = commitFlag === -1 ? undefined : args.splice(commitFlag, 2)[1];
+let root = args[0] ? resolve(args[0]) : undefined;
 
-if (!root || !existsSync(join(root, 'packages/core/src'))) {
+if (!root) {
+  ({ root, commit: commitArg } = extractInstalledTag());
+}
+
+if (!existsSync(join(root, 'packages/core/src'))) {
   console.error('Usage: node scripts/akar-meta.mjs <akar-checkout> [--commit <sha>]');
   process.exit(1);
 }
@@ -378,6 +388,27 @@ function jsdocText(raw) {
 
 function baseName(file) {
   return file.split('/').at(-1).replace(/\.vue$/, '');
+}
+
+/** Extracts and installs the Akar tag that matches the installed `akar` version. */
+function extractInstalledTag() {
+  const repo = resolve(HUB, process.env.AKAR_SOURCE ?? '../akar');
+  const installed = JSON.parse(readFileSync(join(HUB, 'node_modules/akar/package.json'), 'utf8')).version;
+  const tag = `v${installed}`;
+  let sha;
+  try {
+    const args = ['-C', repo, 'rev-parse', '--verify', `${tag}^{commit}`];
+    sha = execFileSync('git', args, { encoding: 'utf8' }).trim();
+  } catch {
+    console.error(`${repo} has no tag ${tag} (the installed version): run \`git -C ${repo} fetch --tags\``);
+    process.exit(1);
+  }
+  const dir = mkdtempSync(join(tmpdir(), `akar-${tag}-`));
+  console.log(`Extracting ${tag} (${sha.slice(0, 7)}) to ${dir}`);
+  const extract = 'git -C "$0" archive "$1" | tar -x -C "$2"';
+  execFileSync('sh', ['-c', extract, repo, tag, dir], { stdio: 'inherit' });
+  execFileSync('pnpm', ['install', '--frozen-lockfile'], { cwd: dir, stdio: 'inherit' });
+  return { root: dir, commit: sha };
 }
 
 function gitHead(dir) {
