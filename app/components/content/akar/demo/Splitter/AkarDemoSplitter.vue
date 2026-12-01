@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { SplitterGroup, SplitterPanel, SplitterResizeHandle } from 'akar';
+import './styles.css';
 </script>
 
 <template>

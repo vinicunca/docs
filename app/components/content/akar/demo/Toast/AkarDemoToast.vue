@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ToastAction, ToastDescription, ToastProvider, ToastRoot, ToastTitle, ToastViewport } from 'akar';
+import { ToastAction, ToastDescription, ToastPortal, ToastProvider, ToastRoot, ToastTitle, ToastViewport } from 'akar';
 import { ref } from 'vue';
 import './styles.css';
 
@@ -62,7 +62,9 @@ function handleClick() {
           </button>
         </ToastAction>
       </ToastRoot>
-      <ToastViewport class="ToastViewport" />
+      <ToastPortal>
+        <ToastViewport class="ToastViewport" />
+      </ToastPortal>
     </ToastProvider>
   </div>
 </template>

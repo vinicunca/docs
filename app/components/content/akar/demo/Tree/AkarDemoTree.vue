@@ -34,12 +34,12 @@ const items = [
   <div class="akar-demo akar-demo-Tree">
     <TreeRoot
       v-slot="{ flattenItems }"
-      class="text-blackA11 text-sm font-medium p-2 list-none rounded-lg bg-white w-56 select-none"
+      class="color-[var(--ui-color-text-highlighted)] text-sm font-medium p-2 list-none border border-[var(--ui-color-border)] rounded-lg bg-[var(--ui-color-bg)] w-56 select-none"
       :items="items"
       :get-key="(item) => item.title"
       :default-expanded="['components']"
     >
-      <h2 class="text-blackA11 font-semibold px-2 pt-1 !text-base">
+      <h2 class="color-[var(--ui-color-text-highlighted)] font-semibold px-2 pt-1 !text-base">
         Directory Structure
       </h2>
       <TreeItem
@@ -48,7 +48,7 @@ const items = [
         :key="item._id"
         :style="{ 'padding-left': `${item.level + 0.5}rem` }"
         v-bind="item.bind"
-        class="focus:ring-grass8 data-[selected]:bg-grass4 my-0.5 px-2 py-1 outline-none rounded flex items-center focus:ring-2"
+        class="focus:ring-[var(--ui-color-primary)] data-[selected]:bg-[var(--ui-color-bg-accented)] my-0.5 px-2 py-1 outline-none rounded flex items-center focus:ring-2"
       >
         <template v-if="item.hasChildren">
           <PIcon

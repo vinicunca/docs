@@ -20,7 +20,7 @@
     position: absolute;
     overflow: hidden;
     border-radius: 4px;
-    color: #e7e5e4;
+    color: var(--ui-color-border-accented);
     transition: color 150ms;
     width: var(--akar-rating-item-step-width);
     opacity: var(--akar-rating-item-step-opacity);
@@ -28,12 +28,12 @@
   }
 
   .RatingItemIndicator[data-state='active'] {
-    color: hsl(142.1 70.6% 45.3%);
-    filter: drop-shadow(0 1px 4px hsl(142.1 70.6% 45.3% / 0.5));
+    color: var(--ui-color-success);
+    filter: drop-shadow(0 1px 4px color-mix(in oklab, var(--ui-color-success) 50%, transparent));
   }
 
   .RatingItemIndicator:focus-visible {
-    outline: 2px solid hsl(142.1 70.6% 45.3%);
+    outline: 2px solid var(--ui-color-success);
     outline-offset: 2px;
   }
 

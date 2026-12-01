@@ -8,7 +8,8 @@
   }
 
   .CheckboxRoot {
-    background-color: white;
+    background-color: var(--ui-color-bg);
+    border: 1px solid var(--ui-color-border);
     width: 25px;
     height: 25px;
     border-radius: 4px;
@@ -20,8 +21,8 @@
   .CheckboxRoot:hover {
     background-color: var(--grass-3);
   }
-  .CheckboxRoot:focus {
-    box-shadow: 0 0 0 2px black;
+  .CheckboxRoot:focus-visible {
+    box-shadow: 0 0 0 2px var(--grass-7);
   }
 
   .CheckboxIndicator {

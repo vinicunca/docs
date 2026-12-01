@@ -1,37 +1,15 @@
-:root,
-.light,
-.light-theme {
-  --grass-1: #fbfefb;
-  --grass-2: #f5fbf5;
-  --grass-3: #e9f6e9;
-  --grass-4: #daf1db;
-  --grass-5: #c9e8ca;
-  --grass-6: #b2ddb5;
-  --grass-7: #94ce9a;
-  --grass-8: #65ba74;
-  --grass-9: #46a758;
-  --grass-10: #3e9b4f;
-  --grass-11: #2a7e3b;
-  --grass-12: #203c25;
-}
-
-@supports (color: color(display-p3 1 1 1)) {
-  @media (color-gamut: p3) {
-    :root,
-    .light,
-    .light-theme {
-      --grass-1: color(display-p3 0.986 0.996 0.985);
-      --grass-2: color(display-p3 0.966 0.983 0.964);
-      --grass-3: color(display-p3 0.923 0.965 0.917);
-      --grass-4: color(display-p3 0.872 0.94 0.865);
-      --grass-5: color(display-p3 0.811 0.908 0.802);
-      --grass-6: color(display-p3 0.733 0.864 0.724);
-      --grass-7: color(display-p3 0.628 0.803 0.622);
-      --grass-8: color(display-p3 0.477 0.72 0.482);
-      --grass-9: color(display-p3 0.38 0.647 0.378);
-      --grass-10: color(display-p3 0.344 0.598 0.342);
-      --grass-11: color(display-p3 0.263 0.488 0.261);
-      --grass-12: color(display-p3 0.151 0.233 0.153);
-    }
-  }
+/* The grass scale, mapped onto the docs theme's primary color. */
+:root {
+  --grass-1: color-mix(in oklab, var(--ui-color-primary) 3%, var(--ui-color-bg));
+  --grass-2: color-mix(in oklab, var(--ui-color-primary) 6%, var(--ui-color-bg));
+  --grass-3: color-mix(in oklab, var(--ui-color-primary) 11%, var(--ui-color-bg));
+  --grass-4: color-mix(in oklab, var(--ui-color-primary) 16%, var(--ui-color-bg));
+  --grass-5: color-mix(in oklab, var(--ui-color-primary) 22%, var(--ui-color-bg));
+  --grass-6: color-mix(in oklab, var(--ui-color-primary) 30%, var(--ui-color-bg));
+  --grass-7: color-mix(in oklab, var(--ui-color-primary) 42%, var(--ui-color-bg));
+  --grass-8: color-mix(in oklab, var(--ui-color-primary) 60%, var(--ui-color-bg));
+  --grass-9: var(--ui-color-primary);
+  --grass-10: color-mix(in oklab, var(--ui-color-primary) 88%, var(--ui-color-text-highlighted));
+  --grass-11: color-mix(in oklab, var(--ui-color-primary) 70%, var(--ui-color-text-highlighted));
+  --grass-12: color-mix(in oklab, var(--ui-color-primary) 30%, var(--ui-color-text-highlighted));
 }

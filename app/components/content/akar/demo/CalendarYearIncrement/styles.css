@@ -1,5 +1,6 @@
 @import '../_colors/black-alpha.css';
 @import '../_colors/grass.css';
+@import '../_colors/mauve.css';
 
 @scope (.akar-demo-CalendarYearIncrement) {
   .Icon {
@@ -10,8 +11,8 @@
   .Calendar {
     margin-top: 1.5rem;
     border-width: 1px;
-    border-color: #000000;
-    background-color: #ffffff;
+    border-color: var(--ui-color-border);
+    background-color: var(--ui-color-bg);
     box-shadow:
       0 4px 6px -1px rgba(0, 0, 0, 0.1),
       0 2px 4px -1px rgba(0, 0, 0, 0.06);
@@ -30,20 +31,19 @@
     align-items: center;
     width: 2.5rem;
     height: 2.5rem;
-    color: #000000;
+    color: var(--ui-color-text-highlighted);
     background-color: transparent;
     cursor: pointer;
   }
 
   .CalendarNavButton:hover {
-    color: #ffffff;
-    background-color: #000000;
+    color: var(--ui-color-text-inverted);
+    background-color: var(--ui-color-bg-inverted);
   }
 
   .CalendarHeading {
     font-weight: 500;
-    color: #000000;
-    color: 15px;
+    color: var(--ui-color-text-highlighted);
   }
 
   .CalendarWrapper {
@@ -71,19 +71,15 @@
   .CalendarGridRow {
     display: grid;
     margin-bottom: 0.25rem;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    width: 100%;
-  }
-
-  .CalendarGridRow[data-reka-calendar-month-view] {
     grid-template-columns: repeat(7, minmax(0, 1fr));
+    width: 100%;
   }
 
   .CalendarHeadCell {
     border-radius: 0.375rem;
     font-size: 0.75rem;
     line-height: 1rem;
-    color: #000000;
+    color: var(--ui-color-text-highlighted);
     font-weight: 400;
   }
 
@@ -106,36 +102,36 @@
     font-size: 0.875rem;
     line-height: 1.25rem;
     font-weight: 400;
-    color: #000000;
+    color: var(--ui-color-text-highlighted);
     white-space: nowrap;
     background-color: transparent;
   }
 
   .CalendarCellTrigger:hover {
-    border-color: #000000;
+    border-color: var(--ui-color-border-accented);
   }
 
-  .CalendarCellTrigger:focus {
-    box-shadow: 0 0 0 2px #000000;
+  .CalendarCellTrigger:focus-visible {
+    box-shadow: 0 0 0 2px var(--grass-7);
   }
 
   .CalendarCellTrigger[data-disabled] {
     cursor: none;
-    color: rgba(0, 0, 0, 0.3);
+    color: var(--ui-color-text-dimmed);
   }
 
   .CalendarCellTrigger[data-selected] {
-    background-color: #000000;
-    color: #ffffff;
+    background-color: var(--ui-color-bg-inverted);
+    color: var(--ui-color-text-inverted);
     font-weight: 500;
   }
 
   .CalendarCellTrigger[data-selected]::before {
-    background-color: #ffffff;
+    background-color: transparent;
   }
 
   .CalendarCellTrigger[data-unavailable] {
-    color: rgba(0, 0, 0, 0.3);
+    color: var(--ui-color-text-dimmed);
     text-decoration: line-through;
   }
 
@@ -147,7 +143,7 @@
     width: 0.25rem;
     height: 0.25rem;
     border-radius: 9999px;
-    background-color: #ffffff;
+    background-color: transparent;
   }
 
   .CalendarCellTrigger[data-today]::before {
@@ -167,7 +163,7 @@
   }
 
   .Label {
-    color: #fff;
+    color: var(--ui-color-text-highlighted);
   }
 
   .SelectTrigger {
@@ -180,27 +176,29 @@
     line-height: 1;
     height: 35px;
     gap: 5px;
-    background-color: white;
+    background-color: var(--ui-color-bg);
+    border: 1px solid var(--ui-color-border);
     color: var(--grass-11);
     box-shadow: 0 2px 10px var(--black-a7);
   }
   .SelectTrigger:hover {
     background-color: var(--mauve-3);
   }
-  .SelectTrigger:focus {
-    box-shadow: 0 0 0 2px black;
+  .SelectTrigger:focus-visible {
+    box-shadow: 0 0 0 2px var(--grass-7);
   }
   .SelectTrigger[data-placeholder] {
     color: var(--grass-9);
   }
 
   .SelectIcon {
-    color: Var(--grass-11);
+    color: var(--grass-11);
   }
 
   .SelectContent {
     overflow: hidden;
-    background-color: white;
+    background-color: var(--ui-color-bg);
+    border: 1px solid var(--ui-color-border);
     border-radius: 6px;
     box-shadow:
       0px 10px 38px -10px rgba(22, 23, 24, 0.35),
@@ -230,7 +228,7 @@
   .SelectItem[data-highlighted] {
     outline: none;
     background-color: var(--grass-9);
-    color: var(--grass-1);
+    color: var(--ui-color-text-inverted);
   }
 
   .SelectLabel {
@@ -260,7 +258,7 @@
     align-items: center;
     justify-content: center;
     height: 25px;
-    background-color: white;
+    background-color: var(--ui-color-bg);
     color: var(--grass-11);
     cursor: default;
   }

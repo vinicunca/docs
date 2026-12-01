@@ -26,12 +26,12 @@
   }
 
   .Button:hover {
-    background-color: rgb(255 255 255 / 0.1);
+    background-color: var(--ui-color-bg-elevated);
   }
 
   .Button[data-selected] {
-    background-color: rgb(255 255 255);
-    color: var(--black-a11);
+    background-color: var(--ui-color-bg-inverted);
+    color: var(--ui-color-text-inverted);
   }
 
   .PaginationEllipsis {
@@ -46,6 +46,6 @@
     display: flex;
     align-items: center;
     gap: 0.25rem;
-    color: rgb(255 255 255);
+    color: var(--ui-color-text);
   }
 }

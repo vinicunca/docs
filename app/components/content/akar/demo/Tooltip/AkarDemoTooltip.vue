@@ -14,7 +14,6 @@ import './styles.css';
         </TooltipTrigger>
         <TooltipPortal>
           <TooltipContent
-            as-child
             class="TooltipContent"
             :side-offset="5"
           >

@@ -1,3 +1,4 @@
+/* `--white` is the surface color: white in light mode, the page background in dark mode. */
 :root {
-  --white: white;
+  --white: var(--ui-color-bg);
 }

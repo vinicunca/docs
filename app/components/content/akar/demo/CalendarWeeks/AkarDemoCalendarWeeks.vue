@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { CalendarCell, CalendarCellTrigger, CalendarGrid, CalendarGridBody, CalendarGridHead, CalendarGridRow, CalendarHeadCell, CalendarHeader, CalendarHeading, CalendarNext, CalendarPrev, CalendarRoot } from 'akar';
 import { getWeekNumber } from 'akar/date';
+import './styles.css';
 </script>
 
 <template>

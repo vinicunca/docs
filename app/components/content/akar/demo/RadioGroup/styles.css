@@ -14,7 +14,8 @@
   }
 
   .RadioGroupItem {
-    background-color: white;
+    background-color: var(--ui-color-bg);
+    border: 1px solid var(--ui-color-border);
     width: 25px;
     height: 25px;
     border-radius: 100%;
@@ -23,8 +24,8 @@
   .RadioGroupItem:hover {
     background-color: var(--grass-3);
   }
-  .RadioGroupItem:focus {
-    box-shadow: 0 0 0 2px black;
+  .RadioGroupItem:focus-visible {
+    box-shadow: 0 0 0 2px var(--grass-7);
   }
 
   .RadioGroupIndicator {
@@ -45,7 +46,7 @@
   }
 
   .Label {
-    color: white;
+    color: var(--ui-color-text);
     font-size: 15px;
     line-height: 1;
     padding-left: 15px;

@@ -23,11 +23,11 @@ function onRemove(values: Array<string>) {
         v-for="tag in tags"
         :key="tag"
         :value="tag"
-        class="color-grass11 data-[state=checked]:bg-grass9 focus-visible:ring-grass7 text-sm font-medium px-2 py-1 outline-none rounded-lg bg-white flex gap-1.5 cursor-default shadow-md items-center justify-center data-[state=checked]:color-white data-[disabled]:opacity-50 focus-visible:ring-2"
+        class="color-text-highlighted data-[state=checked]:bg-primary focus-visible:ring-primary/50 text-sm font-medium px-2 py-1 outline-none rounded-lg bg-background border border-border data-[state=checked]:border-primary flex gap-1.5 cursor-default shadow-md items-center justify-center data-[state=checked]:color-text-inverted data-[disabled]:opacity-50 focus-visible:ring-2"
       >
         <TagGroupItemText>{{ tag }}</TagGroupItemText>
         <TagGroupItemDelete
-          class="hover:bg-blackA4 focus-visible:ring-grass7 p-0.5 rounded bg-transparent focus-visible:outline-none focus-visible:ring-2"
+          class="hover:bg-current/15 focus-visible:ring-primary/50 p-0.5 rounded bg-transparent focus-visible:outline-none focus-visible:ring-2"
         >
           <PIcon
             name="i-lucide-x"
@@ -37,7 +37,7 @@ function onRemove(values: Array<string>) {
       </TagGroupItem>
       <span
         v-if="!tags.length"
-        class="color-mauve11 text-sm"
+        class="color-text-muted text-sm"
       >No fruits</span>
     </TagGroupRoot>
   </div>

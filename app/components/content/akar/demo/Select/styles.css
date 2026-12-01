@@ -18,15 +18,16 @@
     line-height: 1;
     height: 35px;
     gap: 5px;
-    background-color: white;
+    background-color: var(--ui-color-bg);
+    border: 1px solid var(--ui-color-border);
     color: var(--grass-11);
     box-shadow: 0 2px 10px var(--black-a7);
   }
   .SelectTrigger:hover {
     background-color: var(--mauve-3);
   }
-  .SelectTrigger:focus {
-    box-shadow: 0 0 0 2px black;
+  .SelectTrigger:focus-visible {
+    box-shadow: 0 0 0 2px var(--grass-7);
   }
   .SelectTrigger[data-placeholder] {
     color: var(--grass-9);
@@ -38,7 +39,8 @@
 
   .SelectContent {
     overflow: hidden;
-    background-color: white;
+    background-color: var(--ui-color-bg);
+    border: 1px solid var(--ui-color-border);
     border-radius: 6px;
     box-shadow:
       0px 10px 38px -10px rgba(22, 23, 24, 0.35),
@@ -68,7 +70,7 @@
   .SelectItem[data-highlighted] {
     outline: none;
     background-color: var(--grass-9);
-    color: var(--grass-1);
+    color: var(--ui-color-text-inverted);
   }
 
   .SelectLabel {
@@ -98,7 +100,7 @@
     align-items: center;
     justify-content: center;
     height: 25px;
-    background-color: white;
+    background-color: var(--ui-color-bg);
     color: var(--grass-11);
     cursor: default;
   }

@@ -33,24 +33,24 @@
     border-radius: 9999px;
     width: 1.5rem;
     height: 1.5rem;
-    color: var(--grass11);
-    box-shadow: 0 0 0 2px #000;
+    color: var(--grass-11);
+    box-shadow: 0 0 0 2px var(--ui-color-border-accented);
   }
 
   .StepperItem[data-disabled] .StepperIndicator {
-    color: #9ca3af;
+    color: var(--ui-color-text-dimmed);
   }
 
   .StepperItem[data-state='active'] .StepperIndicator {
-    background-color: #000;
-    color: #fff;
-    box-shadow: 0 0 0 2px #000;
+    background-color: var(--ui-color-bg-inverted);
+    color: var(--ui-color-text-inverted);
+    box-shadow: 0 0 0 2px var(--ui-color-bg-inverted);
   }
 
   .StepperItem[data-state='completed'] .StepperIndicator {
-    background-color: var(--green9);
-    color: #fff;
-    box-shadow: 0 0 0 2px var(--green9);
+    background-color: var(--green-9);
+    color: var(--ui-color-text-inverted);
+    box-shadow: 0 0 0 2px var(--green-9);
   }
 
   .StepperIcon {
@@ -61,30 +61,30 @@
   .StepperTitle {
     font-size: 0.875rem;
     font-weight: 500;
-    color: #000;
+    color: var(--ui-color-text-highlighted);
   }
 
   .StepperDescription {
     font-size: 0.75rem;
-    color: #000;
+    color: var(--ui-color-text-muted);
   }
 
   .StepperSeparator {
     width: 20px;
     height: 1px;
     flex-shrink: 0;
-    background-color: var(--green5);
+    background-color: var(--green-5);
   }
 
   .StepperItem[data-state='active'] .StepperSeparator {
-    background-color: #000;
+    background-color: var(--ui-color-text-highlighted);
   }
 
   .StepperItem[data-state='completed'] .StepperSeparator {
-    background-color: var(--green9);
+    background-color: var(--green-9);
   }
 
   .StepperItem[data-disabled] {
-    background-color: #d1d5db;
+    background-color: var(--ui-color-border);
   }
 }

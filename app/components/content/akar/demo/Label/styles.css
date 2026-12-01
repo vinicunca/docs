@@ -1,4 +1,5 @@
 @import '../_colors/black-alpha.css';
+@import '../_colors/grass.css';
 
 @scope (.akar-demo-Label) {
   /* reset */
@@ -10,7 +11,7 @@
     font-size: 15px;
     font-weight: 500;
     line-height: 35px;
-    color: white;
+    color: var(--ui-color-text-highlighted);
   }
 
   .Input {
@@ -23,15 +24,15 @@
     height: 35px;
     font-size: 15px;
     line-height: 1;
-    color: white;
-    background-color: var(--black-a5);
-    box-shadow: 0 0 0 1px var(--black-a9);
+    color: var(--ui-color-text-highlighted);
+    background-color: var(--ui-color-bg);
+    box-shadow: 0 0 0 1px var(--ui-color-border-accented);
   }
-  .Input:focus {
-    box-shadow: 0 0 0 2px black;
+  .Input:focus-visible {
+    box-shadow: 0 0 0 2px var(--grass-7);
   }
   .Input::selection {
-    background-color: var(--black-a9);
-    color: white;
+    background-color: var(--grass-5);
+    color: var(--ui-color-text-highlighted);
   }
 }

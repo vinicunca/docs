@@ -9,7 +9,8 @@
   }
 
   .Toggle {
-    background-color: white;
+    background-color: var(--ui-color-bg);
+    border: 1px solid var(--ui-color-border);
     color: var(--mauve-11);
     height: 35px;
     width: 35px;
@@ -28,7 +29,7 @@
     background-color: var(--grass-6);
     color: var(--grass-12);
   }
-  .Toggle:focus {
-    box-shadow: 0 0 0 2px black;
+  .Toggle:focus-visible {
+    box-shadow: 0 0 0 2px var(--grass-7);
   }
 }

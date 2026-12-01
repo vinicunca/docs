@@ -10,8 +10,8 @@
   .MonthRangePicker {
     margin-top: 1.5rem;
     border-radius: 0.75rem;
-    border: 1px solid #e5e5e5;
-    background-color: #ffffff;
+    border: 1px solid var(--ui-color-border);
+    background-color: var(--ui-color-bg);
     box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
     padding: 1rem;
   }
@@ -28,24 +28,24 @@
     align-items: center;
     width: 2rem;
     height: 2rem;
-    color: #000000;
+    color: var(--ui-color-text-highlighted);
     background-color: transparent;
     cursor: pointer;
     border-radius: 0.375rem;
   }
 
   .MonthRangePickerNavButton:hover {
-    background-color: #fafaf9;
+    background-color: var(--ui-color-bg-muted);
   }
 
-  .MonthRangePickerNavButton:focus {
-    box-shadow: 0 0 0 2px #000000;
+  .MonthRangePickerNavButton:focus-visible {
+    box-shadow: 0 0 0 2px var(--grass-7);
   }
 
   .MonthRangePickerHeading {
     font-size: 0.875rem;
     font-weight: 500;
-    color: #000000;
+    color: var(--ui-color-text-highlighted);
   }
 
   .MonthRangePickerWrapper {
@@ -83,7 +83,7 @@
     border-radius: 0.5rem;
     font-size: 0.875rem;
     font-weight: 400;
-    color: #000000;
+    color: var(--ui-color-text-highlighted);
     background-color: transparent;
     outline: none;
     cursor: pointer;
@@ -94,18 +94,18 @@
     background-color: var(--grass-5);
   }
 
-  .MonthRangePickerCellTrigger:focus {
-    box-shadow: 0 0 0 2px #000000;
+  .MonthRangePickerCellTrigger:focus-visible {
+    box-shadow: 0 0 0 2px var(--grass-7);
   }
 
   .MonthRangePickerCellTrigger[data-disabled] {
-    color: rgba(0, 0, 0, 0.3);
+    color: var(--ui-color-text-dimmed);
     pointer-events: none;
   }
 
   .MonthRangePickerCellTrigger[data-selected] {
     background-color: var(--grass-10);
-    color: #ffffff;
+    color: var(--ui-color-text-inverted);
     font-weight: 500;
   }
 
@@ -114,7 +114,7 @@
   }
 
   .MonthRangePickerCellTrigger[data-unavailable] {
-    color: rgba(0, 0, 0, 0.3);
+    color: var(--ui-color-text-dimmed);
     text-decoration: line-through;
     pointer-events: none;
   }
@@ -135,6 +135,6 @@
   }
 
   .MonthRangePickerCellTrigger[data-selected]::before {
-    background-color: #ffffff;
+    background-color: var(--ui-color-text-inverted);
   }
 }

@@ -12,7 +12,7 @@
     width: 45px;
     height: 45px;
     border-radius: 100%;
-    background-color: var(--black-a3);
+    background-color: var(--ui-color-bg-accented);
   }
 
   .AvatarImage {
@@ -28,7 +28,9 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: white;
+    background-color: var(--ui-color-bg);
+    border: 1px solid var(--ui-color-border);
+    border-radius: inherit;
     color: var(--grass-11);
     font-size: 15px;
     line-height: 1;

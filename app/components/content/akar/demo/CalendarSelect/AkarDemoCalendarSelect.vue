@@ -2,6 +2,7 @@
 import { createCalendar, getLocalTimeZone, toCalendar, today } from '@internationalized/date';
 import { CalendarCell, CalendarCellTrigger, CalendarGrid, CalendarGridBody, CalendarGridHead, CalendarGridRow, CalendarHeadCell, CalendarHeader, CalendarHeading, CalendarNext, CalendarPrev, CalendarRoot, Label, SelectContent, SelectGroup, SelectItem, SelectItemIndicator, SelectItemText, SelectLabel, SelectPortal, SelectRoot, SelectScrollDownButton, SelectScrollUpButton, SelectSeparator, SelectTrigger, SelectValue, SelectViewport } from 'akar';
 import { computed, ref } from 'vue';
+import './styles.css';
 
 const preferences = [
   { locale: 'en-US', label: 'Default', ordering: 'gregory' },

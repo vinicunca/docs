@@ -1,6 +1,8 @@
 @import '../_colors/black-alpha.css';
 @import '../_colors/mauve.css';
 @import '../_colors/grass.css';
+@import '../_colors/gray.css';
+@import '../_colors/green.css';
 
 @scope (.akar-demo-DateRangeField) {
   .DateFieldWrapper {
@@ -22,7 +24,7 @@
     border-radius: 0.25rem;
     border-width: 1px;
     text-align: center;
-    background-color: #ffffff;
+    background-color: var(--ui-color-bg);
     user-select: none;
     color: var(--green-10);
     border: 1px solid var(--gray-9);
@@ -33,7 +35,7 @@
   }
 
   .DateField[data-invalid] {
-    border: 1px solid var(--red-500);
+    border: 1px solid var(--ui-color-error);
   }
 
   .DateFieldLiteral {
@@ -53,6 +55,6 @@
   }
 
   .DateFieldSegment[aria-valuetext='Empty'] {
-    color: var(--grass-6);
+    color: var(--ui-color-text-dimmed);
   }
 }
