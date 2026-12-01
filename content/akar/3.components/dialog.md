@@ -136,7 +136,13 @@ Defer mounting with `forceMount` / [`Presence`](/akar/utilities/presence). See t
 
 ::akar-data-attributes
 ---
-data: [{"attribute":"[data-state]","values":["open","closed"]}]
+data: [{"attribute":"[data-state]","values":["open","closed"]},{"attribute":"[data-nested-dialog-open]","values":"Present when a dialog nested in this one is open"}]
+---
+::
+
+::akar-css-variables
+---
+data: [{"cssVariable":"--nested-dialogs","description":"The number of dialogs nested in this one that are open, at any depth"}]
 ---
 ::
 

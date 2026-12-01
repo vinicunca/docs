@@ -205,6 +205,8 @@ Set `multiline` and render the input as a `textarea`. Enter adds a line break. C
 
 ## Accessibility
 
+`EditableInput` takes the `id` of `EditableRoot`, so a `<label for>` that points at that id names it. Without a label, `aria-label` or `aria-labelledby`, the input is named "editable input", which you can translate with the `editableInput` key of [`ConfigProvider`](/akar/utilities/config-provider#translations). When `disabled` is set, the preview leaves the tab order and the editor cannot be opened.
+
 ### Keyboard Interactions
 
 ::akar-keyboard

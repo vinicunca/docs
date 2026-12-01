@@ -156,7 +156,7 @@ A button that allows users to dismiss the toast before its duration has elapsed.
 
 ### Custom hotkey
 
-Override the default hotkey using the `event.code` value for each key from [keycode.info](https://keycode.info/).
+Override the default hotkey with an array of keys that must all be pressed together. Each entry is a modifier (`altKey`, `ctrlKey`, `metaKey`, `shiftKey`), a key code from [keycode.info](https://keycode.info/) (`KeyT`), or a key name (`t`).
 
 ```vue{4}
 <template>
